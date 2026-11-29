@@ -1,72 +1,6 @@
 {
-  "updated_at": "2026-11-28T19:42:36.234000+00:00",
+  "updated_at": "2026-11-29T06:21:38.980197+00:00",
   "events": [
-    {
-      "id": "tm:Z7r9jZ1AAZfPo",
-      "title": "Manitoba Moose vs. Belleville Senators",
-      "date": "2026-11-28",
-      "time": "14:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZfPo",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:1778v0G6CXpyPwR",
-      "title": "Grandpa's Home Alone",
-      "date": "2026-11-28",
-      "time": "18:00",
-      "venue": "Destination Dinner Stage",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/grandpas-home-alone-winnipeg-manitoba-11-28-2026/event/110064EF96E65CAF",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:rZ7HnEZ1AfGfk7",
-      "title": "Ripperz Album Release",
-      "date": "2026-11-28",
-      "time": "18:45",
-      "venue": "The Park Theatre",
-      "category": "music",
-      "url": "https://www.ticketweb.ca/event/ripperz-album-release-the-park-theatre-tickets/14314184",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:1778v0G6u28ujeN",
-      "title": "Amanda Marshall - The Dirty 30 Tour",
-      "date": "2026-11-28",
-      "time": "19:30",
-      "venue": "Burton Cummings Theatre",
-      "category": "music",
-      "url": "https://www.ticketmaster.ca/amanda-marshall-the-dirty-30-tour-winnipeg-manitoba-11-28-2026/event/110064D3D035C0A3",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:Z7r9jZ1AAedGJ",
-      "title": "Bassem Youssef",
-      "date": "2026-11-28",
-      "time": "19:30",
-      "venue": "Centennial Concert Hall",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAedGJ",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:rZ7HnEZ1AfuKaf",
-      "title": "ResponderPalooza Night 2",
-      "date": "2026-11-28",
-      "time": "20:00",
-      "venue": "Sidestage",
-      "category": "music",
-      "url": "https://www.ticketweb.ca/event/responderpalooza-night-2-sidestage-tickets/14353254",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
     {
       "id": "tm:rZ7HnEZ1Af8Kuf",
       "title": "Screening of Poly Styrene: I Am a Cliche",
@@ -1406,6 +1340,17 @@
       "venue": "Burton Cummings Theatre",
       "category": "date",
       "url": "https://www.ticketmaster.ca/nurse-john-against-medical-advice-readmitted-winnipeg-manitoba-01-24-2027/event/110065658C7F3B86",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1A4vzod",
+      "title": "Legally Blonde — Girls’ Night Out",
+      "date": "2027-01-26",
+      "time": "18:15",
+      "venue": "The Park Theatre",
+      "category": "date",
+      "url": "https://www.ticketweb.ca/event/legally-blonde-girls-night-the-park-theatre-tickets/15078443",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -3287,6 +3232,61 @@
       "venue": "Destination Dinner Stage",
       "category": "date",
       "url": "https://www.ticketmaster.ca/taylor-made-dreams-winnipeg-manitoba-04-24-2027/event/1100655DAFBA9807",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:16oZk4Pj3ZAGe8aG",
+      "title": "Taylor Made Dreams",
+      "date": "2027-04-25",
+      "time": "17:00",
+      "venue": "Destination Dinner Stage",
+      "category": "date",
+      "url": "https://www.ticketmaster.ca/taylor-made-dreams-winnipeg-manitoba-04-25-2027/event/11006565712B1F8B",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:1Av7Z_4GkMd4hda",
+      "title": "Winnipeg Comedy Festival",
+      "date": "2027-04-29",
+      "time": "19:30",
+      "venue": "Burton Cummings Theatre",
+      "category": "date",
+      "url": "https://www.ticketmaster.ca/winnipeg-comedy-festival-winnipeg-manitoba-04-29-2027/event/1100655DC355B0C9",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:1Av7Z_4GkMd4Dd5",
+      "title": "Winnipeg Comedy Festival",
+      "date": "2027-04-30",
+      "time": "18:30",
+      "venue": "Burton Cummings Theatre",
+      "category": "date",
+      "url": "https://www.ticketmaster.ca/winnipeg-comedy-festival-winnipeg-manitoba-04-30-2027/event/1100655DC357B0CB",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:1Av7Z_4GkMdpldC",
+      "title": "Winnipeg Comedy Festival",
+      "date": "2027-04-30",
+      "time": "21:15",
+      "venue": "Burton Cummings Theatre",
+      "category": "date",
+      "url": "https://www.ticketmaster.ca/winnipeg-comedy-festival-winnipeg-manitoba-04-30-2027/event/1100655DC35AB0CE",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:1Av7Z_4GkMd9hdo",
+      "title": "Winnipeg Comedy Festival",
+      "date": "2027-05-01",
+      "time": "18:30",
+      "venue": "Burton Cummings Theatre",
+      "category": "date",
+      "url": "https://www.ticketmaster.ca/winnipeg-comedy-festival-winnipeg-manitoba-05-01-2027/event/1100655DC35DB0D1",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     }

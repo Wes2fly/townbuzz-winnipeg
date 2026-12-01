@@ -1,28 +1,6 @@
 {
-  "updated_at": "2026-11-30T07:01:20.850541+00:00",
+  "updated_at": "2026-12-01T01:26:49.332721+00:00",
   "events": [
-    {
-      "id": "tm:16v7Z_a-MG7VSJA",
-      "title": "GWAR",
-      "date": "2026-11-30",
-      "time": "19:00",
-      "venue": "Burton Cummings Theatre",
-      "category": "music",
-      "url": "https://www.ticketmaster.ca/gwar-winnipeg-manitoba-11-30-2026/event/1100649877D33985",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:1AoZkfAGkd8RQTD",
-      "title": "Hockey Fights Cancer | Winnipeg Jets vs. Chicago Blackhawks",
-      "date": "2026-11-30",
-      "time": "19:30",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/hockey-fights-cancer-winnipeg-jets-vs-winnipeg-manitoba-11-30-2026/event/11006505D0BDAFFB",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
     {
       "id": "tm:rZ7HnEZ1AfoZG0",
       "title": "FREE: Women's + Non-Binary Open Mic Comedy",
@@ -311,12 +289,12 @@
     },
     {
       "id": "tm:1AoZkf6GkegwnDf",
-      "title": "Black Friday BOGO | Epic Fun Day | Manitoba Moose vs. Iowa Wild ",
+      "title": "Epic Fun Day | Manitoba Moose vs. Iowa Wild ",
       "date": "2026-12-12",
       "time": "14:00",
       "venue": "Canada Life Centre",
       "category": "date",
-      "url": "https://www.ticketmaster.ca/black-friday-bogo-epic-fun-day-winnipeg-manitoba-12-12-2026/event/11006507B5CAAED4",
+      "url": "https://www.ticketmaster.ca/epic-fun-day-manitoba-moose-vs-winnipeg-manitoba-12-12-2026/event/11006507B5CAAED4",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -377,12 +355,12 @@
     },
     {
       "id": "tm:1AoZkf6GkegSBDO",
-      "title": "Black Friday BOGO | Poster Giveaway | Manitoba Moose vs. Iowa Wild ",
+      "title": "Poster Giveaway | Manitoba Moose vs. Iowa Wild ",
       "date": "2026-12-13",
       "time": "14:00",
       "venue": "Canada Life Centre",
       "category": "date",
-      "url": "https://www.ticketmaster.ca/black-friday-bogo-poster-giveaway-manitoba-winnipeg-manitoba-12-13-2026/event/11006507B5CFAEE0",
+      "url": "https://www.ticketmaster.ca/poster-giveaway-manitoba-moose-vs-iowa-winnipeg-manitoba-12-13-2026/event/11006507B5CFAEE0",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -497,6 +475,17 @@
       "price": "Check organizer for pricing"
     },
     {
+      "id": "tm:rZ7HnEZ1A4eZ0d",
+      "title": "ICEMAKERS - Documentary Premiere",
+      "date": "2026-12-16",
+      "time": "19:00",
+      "venue": "Sidestage",
+      "category": "music",
+      "url": "https://www.ticketweb.ca/event/icemakers-documentary-premiere-sidestage-tickets/15080903",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
       "id": "tm:rZ7HnEZ1AfuAu7",
       "title": "Cara Luft's Not So Christmas-y Christmas Show",
       "date": "2026-12-16",
@@ -564,12 +553,12 @@
     },
     {
       "id": "tm:1AoZkf6GkeggQDI",
-      "title": "Black Friday BOGO | Holiday Game | Manitoba Moose vs Rockford IceHogs ",
+      "title": "Holiday Game | Manitoba Moose vs Rockford IceHogs ",
       "date": "2026-12-18",
       "time": "19:00",
       "venue": "Canada Life Centre",
       "category": "date",
-      "url": "https://www.ticketmaster.ca/black-friday-bogo-holiday-game-manitoba-winnipeg-manitoba-12-18-2026/event/11006507B5D5AEE8",
+      "url": "https://www.ticketmaster.ca/holiday-game-manitoba-moose-vs-rockford-winnipeg-manitoba-12-18-2026/event/11006507B5D5AEE8",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -729,12 +718,12 @@
     },
     {
       "id": "tm:1AoZkf6Gkeg5nMw",
-      "title": "Black Friday BOGO | Manitoba Moose vs. Abbotsford Canucks",
+      "title": "Manitoba Moose vs. Abbotsford Canucks",
       "date": "2026-12-29",
       "time": "19:00",
       "venue": "Canada Life Centre",
       "category": "date",
-      "url": "https://www.ticketmaster.ca/black-friday-bogo-manitoba-moose-vs-winnipeg-manitoba-12-29-2026/event/11006507B52EADF2",
+      "url": "https://www.ticketmaster.ca/manitoba-moose-vs-abbotsford-canucks-winnipeg-manitoba-12-29-2026/event/11006507B52EADF2",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -828,12 +817,12 @@
     },
     {
       "id": "tm:1AoZkf6GkeVWQU9",
-      "title": "Black Friday BOGO|Bobblehead Game|Manitoba Moose vs. Calgary Wranglers",
+      "title": "Bobblehead Game | Manitoba Moose vs. Calgary Wranglers",
       "date": "2027-01-01",
       "time": "19:00",
       "venue": "Canada Life Centre",
       "category": "date",
-      "url": "https://www.ticketmaster.ca/black-friday-bogobobblehead-gamemanitoba-moose-vs-winnipeg-manitoba-01-01-2027/event/11006507B4F5AD97",
+      "url": "https://www.ticketmaster.ca/bobblehead-game-manitoba-moose-vs-calgary-winnipeg-manitoba-01-01-2027/event/11006507B4F5AD97",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -905,12 +894,12 @@
     },
     {
       "id": "tm:1AoZkf6GkegPBBd",
-      "title": "Black Friday BOGO|Star Wars Game|Manitoba Moose vs Calgary Wranglers ",
+      "title": "Star Wars Game | Manitoba Moose vs Calgary Wranglers",
       "date": "2027-01-03",
       "time": "14:00",
       "venue": "Canada Life Centre",
       "category": "date",
-      "url": "https://www.ticketmaster.ca/black-friday-bogostar-wars-gamemanitoba-moose-winnipeg-manitoba-01-03-2027/event/11006507B597AE83",
+      "url": "https://www.ticketmaster.ca/star-wars-game-manitoba-moose-vs-winnipeg-manitoba-01-03-2027/event/11006507B597AE83",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -1004,12 +993,12 @@
     },
     {
       "id": "tm:1AoZkf6GkeVXBUr",
-      "title": "Black Friday BOGO | Follow Your Dreams | Manitoba Moose vs Texas Stars",
+      "title": "Follow Your Dreams | Manitoba Moose vs Texas Stars",
       "date": "2027-01-08",
       "time": "19:00",
       "venue": "Canada Life Centre",
       "category": "date",
-      "url": "https://www.ticketmaster.ca/black-friday-bogo-follow-your-dreams-winnipeg-manitoba-01-08-2027/event/11006507B4FBAD9E",
+      "url": "https://www.ticketmaster.ca/follow-your-dreams-manitoba-moose-vs-winnipeg-manitoba-01-08-2027/event/11006507B4FBAD9E",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -1081,12 +1070,12 @@
     },
     {
       "id": "tm:1AoZkf6GkegZ1UE",
-      "title": "Black Friday BOGO | MooseMania | Manitoba Moose vs. Texas Stars",
+      "title": "MooseMania | Manitoba Moose vs. Texas Stars ",
       "date": "2027-01-10",
       "time": "14:00",
       "venue": "Canada Life Centre",
       "category": "date",
-      "url": "https://www.ticketmaster.ca/black-friday-bogo-moosemania-manitoba-moose-winnipeg-manitoba-01-10-2027/event/11006507B500ADA7",
+      "url": "https://www.ticketmaster.ca/moosemania-manitoba-moose-vs-texas-stars-winnipeg-manitoba-01-10-2027/event/11006507B500ADA7",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -1604,6 +1593,17 @@
       "venue": "Burton Cummings Theatre",
       "category": "music",
       "url": "https://www.ticketmaster.ca/dexter-and-the-moonrocks-friends-that-winnipeg-manitoba-02-13-2027/event/11006523E578CA5E",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1A4eZxK",
+      "title": "Throwback Night - 2000s to Early 2010s",
+      "date": "2027-02-13",
+      "time": "20:00",
+      "venue": "Sidestage",
+      "category": "music",
+      "url": "https://www.ticketweb.ca/event/throwback-night-2000s-sidestage-tickets/15080893",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -2950,6 +2950,17 @@
       "price": "Check organizer for pricing"
     },
     {
+      "id": "tm:1AoZk4MGke0rJ_m",
+      "title": "Ty Myers: The Legal Tour 2027",
+      "date": "2027-04-09",
+      "time": "20:00",
+      "venue": "Burton Cummings Theatre",
+      "category": "music",
+      "url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-winnipeg-manitoba-04-09-2027/event/11006577A47A666E",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
       "id": "tm:1AoZkf6GkegFnMr",
       "title": "Mascot Palooza | Manitoba Moose vs. Grand Rapids Griffins ",
       "date": "2027-04-10",
@@ -3276,17 +3287,6 @@
       "venue": "Canada Life Centre",
       "category": "music",
       "url": "https://www.ticketmaster.ca/the-neighbourhood-wourld-tour-ii-winnipeg-manitoba-05-11-2027/event/1100655ABABC7A98",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:rZ7HnEZ1AfxpQd",
-      "title": "Sing Along With Horrible Feeling, Once More! Season 11",
-      "date": "2027-05-11",
-      "time": "19:00",
-      "venue": "The Park Theatre",
-      "category": "date",
-      "url": "https://www.ticketweb.ca/event/sing-along-with-horrible-feeling-the-park-theatre-tickets/14896683",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     }

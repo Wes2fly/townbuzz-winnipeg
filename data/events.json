@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-01T01:26:49.332721+00:00",
+  "updated_at": "2026-12-02T01:38:28.046395+00:00",
   "events": [
-    {
-      "id": "tm:rZ7HnEZ1AfoZG0",
-      "title": "FREE: Women's + Non-Binary Open Mic Comedy",
-      "date": "2026-12-01",
-      "time": "19:00",
-      "venue": "Sidestage",
-      "category": "music",
-      "url": "https://www.ticketweb.ca/event/free-womens-non-binary-sidestage-tickets/14440324",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
     {
       "id": "tm:1778v0G6CXKagOk",
       "title": "Grandpa's Home Alone",
@@ -1257,12 +1246,12 @@
     },
     {
       "id": "tm:rZ7HnEZ1A4vzod",
-      "title": "Legally Blonde — Girls’ Night Out Movie Screening",
+      "title": "Girls’ Night Out - Legally Blonde Movie Screening",
       "date": "2027-01-26",
       "time": "18:15",
       "venue": "The Park Theatre",
       "category": "date",
-      "url": "https://www.ticketweb.ca/event/legally-blonde-girls-night-the-park-theatre-tickets/15078443",
+      "url": "https://www.ticketweb.ca/event/girls-night-out-the-park-theatre-tickets/15078443",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -3027,6 +3016,28 @@
       "price": "Check organizer for pricing"
     },
     {
+      "id": "tm:16v7Z_9xoG7lfwx",
+      "title": "PRESIDENT: LIVE ACROSS NORTH AMERICA 2027",
+      "date": "2027-04-12",
+      "time": "18:30",
+      "venue": "Burton Cummings Theatre",
+      "category": "music",
+      "url": "https://www.ticketmaster.ca/president-live-across-north-america-2027-winnipeg-manitoba-04-12-2027/event/1100657891AD4CA2",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:1AoZk4MGkeWhz4C",
+      "title": "TOTO - 50th Anniversary Celebration",
+      "date": "2027-04-14",
+      "time": "20:00",
+      "venue": "Burton Cummings Theatre",
+      "category": "music",
+      "url": "https://www.ticketmaster.ca/toto-50th-anniversary-celebration-winnipeg-manitoba-04-14-2027/event/11006577BD6F854E",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
       "id": "tm:1Av7Z_4GkUmA_9w",
       "title": "Taylor Made Dreams",
       "date": "2027-04-15",
@@ -3247,6 +3258,17 @@
       "price": "Check organizer for pricing"
     },
     {
+      "id": "tm:1Av7Z_9GknlcUd_",
+      "title": "Cavetown: Running With Scissors North America Pt.2",
+      "date": "2027-05-03",
+      "time": "20:00",
+      "venue": "Burton Cummings Theatre",
+      "category": "music",
+      "url": "https://www.ticketmaster.ca/cavetown-running-with-scissors-north-america-winnipeg-manitoba-05-03-2027/event/1100657AABB760D9",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
       "id": "tm:1av7Z_4rv_gZdC7A",
       "title": "Scott Bradlee's Postmodern Jukebox - The Future Is Vintage World Tour",
       "date": "2027-05-04",
@@ -3265,28 +3287,6 @@
       "venue": "The Park Theatre",
       "category": "music",
       "url": "https://www.ticketweb.ca/event/snotty-nose-rez-kids-the-park-theatre-tickets/14409414",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:rZ7HnEZ1AfC8-V",
-      "title": "Hello Fiasco | WHY",
-      "date": "2027-05-07",
-      "time": "20:00",
-      "venue": "Sidestage",
-      "category": "music",
-      "url": "https://www.ticketweb.ca/event/hello-fiasco-why-sidestage-tickets/14390874",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:1Av7Z_4GknBR6nb",
-      "title": "The Neighbourhood WOURLD TOUR II",
-      "date": "2027-05-11",
-      "time": "19:00",
-      "venue": "Canada Life Centre",
-      "category": "music",
-      "url": "https://www.ticketmaster.ca/the-neighbourhood-wourld-tour-ii-winnipeg-manitoba-05-11-2027/event/1100655ABABC7A98",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     }

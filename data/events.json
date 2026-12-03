@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T01:38:28.046395+00:00",
+  "updated_at": "2026-12-03T06:36:21.927616+00:00",
   "events": [
     {
       "id": "tm:1778v0G6CXKagOk",
@@ -2983,6 +2983,17 @@
       "price": "Check organizer for pricing"
     },
     {
+      "id": "tm:1AoZkpeGkeDyzCE",
+      "title": "Ty Myers: The Legal Tour 2027",
+      "date": "2027-04-10",
+      "time": "20:00",
+      "venue": "Burton Cummings Theatre",
+      "category": "music",
+      "url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-winnipeg-manitoba-04-10-2027/event/11006582BBE783A7",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
       "id": "tm:1AoZkf6GkeSR1mj",
       "title": "Fan Appreciation | Manitoba Moose vs. Grand Rapids Griffins ",
       "date": "2027-04-11",
@@ -3276,17 +3287,6 @@
       "venue": "Burton Cummings Theatre",
       "category": "music",
       "url": "https://www.ticketmaster.ca/scott-bradlees-postmodern-jukebox-the-future-winnipeg-manitoba-05-04-2027/event/1100655781675D34",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:rZ7HnEZ1Af8a8f",
-      "title": "Snotty Nose Rez Kids",
-      "date": "2027-05-06",
-      "time": "20:00",
-      "venue": "The Park Theatre",
-      "category": "music",
-      "url": "https://www.ticketweb.ca/event/snotty-nose-rez-kids-the-park-theatre-tickets/14409414",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     }

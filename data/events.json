@@ -1,39 +1,6 @@
 {
-  "updated_at": "2026-12-03T06:36:21.927616+00:00",
+  "updated_at": "2026-12-04T07:36:59.940347+00:00",
   "events": [
-    {
-      "id": "tm:1778v0G6CXKagOk",
-      "title": "Grandpa's Home Alone",
-      "date": "2026-12-03",
-      "time": "18:00",
-      "venue": "Destination Dinner Stage",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/grandpas-home-alone-winnipeg-manitoba-12-03-2026/event/110064EF93275806",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:rZ7HnEZ1Af83fV",
-      "title": "We're Only Here For the Snacks",
-      "date": "2026-12-03",
-      "time": "18:30",
-      "venue": "Sidestage",
-      "category": "music",
-      "url": "https://www.ticketweb.ca/event/were-only-here-for-the-sidestage-tickets/14412534",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:rZ7HnEZ1AfuEuV",
-      "title": "Andrina Turenne and Friends",
-      "date": "2026-12-03",
-      "time": "19:00",
-      "venue": "The Park Theatre",
-      "category": "music",
-      "url": "https://www.ticketweb.ca/event/andrina-turenne-and-friends-the-park-theatre-tickets/14367374",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
     {
       "id": "tm:1778v0G6CXpBAws",
       "title": "Grandpa's Home Alone",
@@ -662,6 +629,17 @@
       "price": "Check organizer for pricing"
     },
     {
+      "id": "tm:1aoZkpdxA0zZeC8",
+      "title": "Dinner and A Movie At The MET - Home Alone 2",
+      "date": "2026-12-22",
+      "time": "17:00",
+      "venue": "The Metropolitan Entertainment Centre",
+      "category": "date",
+      "url": "https://www.ticketmaster.ca/dinner-and-a-movie-at-the-winnipeg-manitoba-12-22-2026/event/11006583885938DF",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
       "id": "tm:rZ7HnEZ1AfF-ff",
       "title": "Sookram's Double Feature: Die Hard & Fifth Element",
       "date": "2026-12-22",
@@ -971,12 +949,12 @@
     },
     {
       "id": "tm:1AoZkfAGkdoFDeL",
-      "title": "Mittens Giveaway | Winnipeg Jets vs. Nashville Predators",
+      "title": "Slurpee Holders Giveaway | Winnipeg Jets vs. Nashville Predators",
       "date": "2027-01-07",
       "time": "19:00",
       "venue": "Canada Life Centre",
       "category": "date",
-      "url": "https://www.ticketmaster.ca/mittens-giveaway-winnipeg-jets-vs-nashville-winnipeg-manitoba-01-07-2027/event/11006505D123B09F",
+      "url": "https://www.ticketmaster.ca/slurpee-holders-giveaway-winnipeg-jets-vs-winnipeg-manitoba-01-07-2027/event/11006505D123B09F",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -1224,12 +1202,12 @@
     },
     {
       "id": "tm:1AoZkfAGkd8aBWe",
-      "title": "South Asian Heritage Night | Winnipeg Jets vs. Buffalo Sabres",
+      "title": "South Asian Heritage Game | Winnipeg Jets vs. Buffalo Sabres",
       "date": "2027-01-24",
       "time": "15:00",
       "venue": "Canada Life Centre",
       "category": "date",
-      "url": "https://www.ticketmaster.ca/south-asian-heritage-night-winnipeg-jets-winnipeg-manitoba-01-24-2027/event/11006505D027AF42",
+      "url": "https://www.ticketmaster.ca/south-asian-heritage-game-winnipeg-jets-winnipeg-manitoba-01-24-2027/event/11006505D027AF42",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -3287,6 +3265,28 @@
       "venue": "Burton Cummings Theatre",
       "category": "music",
       "url": "https://www.ticketmaster.ca/scott-bradlees-postmodern-jukebox-the-future-winnipeg-manitoba-05-04-2027/event/1100655781675D34",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1Af8a8f",
+      "title": "Snotty Nose Rez Kids",
+      "date": "2027-05-06",
+      "time": "20:00",
+      "venue": "The Park Theatre",
+      "category": "music",
+      "url": "https://www.ticketweb.ca/event/snotty-nose-rez-kids-the-park-theatre-tickets/14409414",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1AfC8-V",
+      "title": "Hello Fiasco | WHY",
+      "date": "2027-05-07",
+      "time": "20:00",
+      "venue": "Sidestage",
+      "category": "music",
+      "url": "https://www.ticketweb.ca/event/hello-fiasco-why-sidestage-tickets/14390874",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     }

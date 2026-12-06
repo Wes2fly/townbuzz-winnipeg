@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T06:31:44.401486+00:00",
+  "updated_at": "2026-12-06T20:02:05.308753+00:00",
   "events": [
     {
       "id": "tm:1Av7Z_pGknMCzEZ",
@@ -108,6 +108,17 @@
       "venue": "Canada Life Centre",
       "category": "date",
       "url": "https://www.ticketmaster.ca/winnipeg-jets-vs-chicago-blackhawks-winnipeg-manitoba-12-10-2026/event/11006505CB33A929",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1A4eK4N",
+      "title": "PRIVATE EVENT",
+      "date": "2026-12-10",
+      "time": "19:00",
+      "venue": "The Park Theatre",
+      "category": "date",
+      "url": "https://www.ticketweb.ca/event/private-event-the-park-theatre-tickets/15093563",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -552,6 +563,17 @@
       "price": "Check organizer for pricing"
     },
     {
+      "id": "tm:rZ7HnEZ1A4eK4S",
+      "title": "Closed for the Holidays",
+      "date": "2026-12-25",
+      "time": "00:00",
+      "venue": "The Park Theatre",
+      "category": "date",
+      "url": "https://www.ticketweb.ca/event/closed-for-the-holidays-the-park-theatre-tickets/15093573",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
       "id": "tm:1778v0G6CXpWPSm",
       "title": "Grandpa's Home Alone",
       "date": "2026-12-26",
@@ -570,6 +592,17 @@
       "venue": "Destination Dinner Stage",
       "category": "date",
       "url": "https://www.ticketmaster.ca/grandpas-home-alone-winnipeg-manitoba-12-27-2026/event/110064EF987C5F25",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1A4eKfS",
+      "title": "Men in Cheap Suits with Special Guest Lisa Bell",
+      "date": "2026-12-27",
+      "time": "20:00",
+      "venue": "The Park Theatre",
+      "category": "music",
+      "url": "https://www.ticketweb.ca/event/men-in-cheap-suits-with-the-park-theatre-tickets/15093533",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -3254,39 +3287,6 @@
       "venue": "Sidestage",
       "category": "music",
       "url": "https://www.ticketweb.ca/event/sold-out-authority-zero-sidestage-tickets/14449344",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:1AoZk4FGkdCS5Bd",
-      "title": "Gianmarco Soresi : The Misery Loves Tour",
-      "date": "2027-05-28",
-      "time": "19:00",
-      "venue": "Club Regent Event Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/gianmarco-soresi-the-misery-loves-tour-winnipeg-manitoba-05-28-2027/event/11006548CECCBE83",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:1k78vPbEGAGG38F",
-      "title": "David Cross - Fake Joy World Tour",
-      "date": "2027-05-29",
-      "time": "20:00",
-      "venue": "Burton Cummings Theatre",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/david-cross-fake-joy-world-tour-winnipeg-manitoba-05-29-2027/event/110065627C312408",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:rZ7HnEZ1Afoeuf",
-      "title": "Bodyjar",
-      "date": "2027-06-01",
-      "time": "19:30",
-      "venue": "Sidestage",
-      "category": "music",
-      "url": "https://www.ticketweb.ca/event/bodyjar-sidestage-tickets/14442354",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     }

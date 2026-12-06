@@ -1,50 +1,6 @@
 {
-  "updated_at": "2026-12-05T20:03:26.548437+00:00",
+  "updated_at": "2026-12-06T06:31:44.401486+00:00",
   "events": [
-    {
-      "id": "tm:1778v0G6CXpBPwW",
-      "title": "Grandpa's Home Alone",
-      "date": "2026-12-05",
-      "time": "18:00",
-      "venue": "Destination Dinner Stage",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/grandpas-home-alone-winnipeg-manitoba-12-05-2026/event/110064EF96EA5CBD",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:1AoZk39GkesKD9M",
-      "title": "Elmo's Got the Moves",
-      "date": "2026-12-05",
-      "time": "18:00",
-      "venue": "Burton Cummings Theatre",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/elmos-got-the-moves-winnipeg-manitoba-12-05-2026/event/11006497B14FB5F7",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:1AoZk39GkewrlO5",
-      "title": "Elmo's Got the Moves Photo Experience- MUST PURCHASE MAIN EVENT TICKET",
-      "date": "2026-12-05",
-      "time": "18:00",
-      "venue": "Burton Cummings Theatre",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/elmos-got-the-moves-photo-experience-winnipeg-manitoba-12-05-2026/event/11006497B27AB80B",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:rZ7HnEZ1A4ZO0S",
-      "title": "ALBUM SIDES presents: An Evening of Paul McCartney + Wings",
-      "date": "2026-12-05",
-      "time": "19:00",
-      "venue": "The Park Theatre",
-      "category": "music",
-      "url": "https://www.ticketweb.ca/event/album-sides-presents-an-evening-the-park-theatre-tickets/15020933",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
     {
       "id": "tm:1Av7Z_pGknMCzEZ",
       "title": "Dinner and A Movie At The MET - Elf",
@@ -3287,6 +3243,50 @@
       "venue": "Centennial Concert Hall",
       "category": "music",
       "url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAekjy",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1Afoau7",
+      "title": "*SOLD OUT* Authority Zero & Belvedere",
+      "date": "2027-05-23",
+      "time": "19:30",
+      "venue": "Sidestage",
+      "category": "music",
+      "url": "https://www.ticketweb.ca/event/sold-out-authority-zero-sidestage-tickets/14449344",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:1AoZk4FGkdCS5Bd",
+      "title": "Gianmarco Soresi : The Misery Loves Tour",
+      "date": "2027-05-28",
+      "time": "19:00",
+      "venue": "Club Regent Event Centre",
+      "category": "date",
+      "url": "https://www.ticketmaster.ca/gianmarco-soresi-the-misery-loves-tour-winnipeg-manitoba-05-28-2027/event/11006548CECCBE83",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:1k78vPbEGAGG38F",
+      "title": "David Cross - Fake Joy World Tour",
+      "date": "2027-05-29",
+      "time": "20:00",
+      "venue": "Burton Cummings Theatre",
+      "category": "date",
+      "url": "https://www.ticketmaster.ca/david-cross-fake-joy-world-tour-winnipeg-manitoba-05-29-2027/event/110065627C312408",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1Afoeuf",
+      "title": "Bodyjar",
+      "date": "2027-06-01",
+      "time": "19:30",
+      "venue": "Sidestage",
+      "category": "music",
+      "url": "https://www.ticketweb.ca/event/bodyjar-sidestage-tickets/14442354",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     }

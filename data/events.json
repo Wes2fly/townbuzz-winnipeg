@@ -1,50 +1,6 @@
 {
-  "updated_at": "2026-12-08T17:52:16.519328+00:00",
+  "updated_at": "2026-12-09T03:26:42.885680+00:00",
   "events": [
-    {
-      "id": "tm:rZ7HnEZ1Afu7G0",
-      "title": "Run the Sound | Urban Music Showcase *FREE*",
-      "date": "2026-12-08",
-      "time": "18:00",
-      "venue": "Sidestage",
-      "category": "music",
-      "url": "https://www.ticketweb.ca/event/run-the-sound-urban-sidestage-tickets/14344324",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:1AoZkfAGkd8AQHI",
-      "title": "Canadian Armed Forces Night | Winnipeg Jets vs. Philadelphia Flyers",
-      "date": "2026-12-08",
-      "time": "19:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/canadian-armed-forces-night-winnipeg-jets-winnipeg-manitoba-12-08-2026/event/11006505D015AF28",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:1Av7Z_8GktV_eSh",
-      "title": "George Canyon & Aaron Pritchett - An Acoustic Cowboy Christmas",
-      "date": "2026-12-08",
-      "time": "19:00",
-      "venue": "Club Regent Event Centre",
-      "category": "music",
-      "url": "https://www.ticketmaster.ca/george-canyon-aaron-pritchett-an-acoustic-winnipeg-manitoba-12-08-2026/event/1100650A74642CDB",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:Z7r9jZ1AAvb7o",
-      "title": "Jann Arden",
-      "date": "2026-12-08",
-      "time": "19:30",
-      "venue": "Centennial Concert Hall",
-      "category": "music",
-      "url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAvb7o",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
     {
       "id": "tm:1AoZkfAGkd5GB0t",
       "title": "Winnipeg Jets vs. Chicago Blackhawks",
@@ -79,6 +35,17 @@
       "price": "Check organizer for pricing"
     },
     {
+      "id": "tm:rZ7HnEZ1Af8zf0",
+      "title": "Punk Rock Fundraiser Show for Sam",
+      "date": "2026-12-11",
+      "time": "19:50",
+      "venue": "Sidestage",
+      "category": "music",
+      "url": "https://www.ticketweb.ca/event/punk-rock-fundraiser-show-for-sidestage-tickets/14438524",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
       "id": "tm:1Av7Z_fGkDFTxsl",
       "title": "JP Hoe Hoe Hoe, Presented by Winnipeg Folk Fest",
       "date": "2026-12-11",
@@ -86,17 +53,6 @@
       "venue": "Burton Cummings Theatre",
       "category": "music",
       "url": "https://www.ticketmaster.ca/jp-hoe-hoe-hoe-presented-by-winnipeg-manitoba-12-11-2026/event/1100654EC8FE2C6B",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:rZ7HnEZ1Af8zf0",
-      "title": "Punk Rock Fundraiser Show for Sam",
-      "date": "2026-12-11",
-      "time": "20:00",
-      "venue": "Sidestage",
-      "category": "music",
-      "url": "https://www.ticketweb.ca/event/punk-rock-fundraiser-show-for-sidestage-tickets/14438524",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -1971,6 +1927,17 @@
       "price": "Check organizer for pricing"
     },
     {
+      "id": "tm:rZ7HnEZ1A47v8S",
+      "title": "Belle Plaine",
+      "date": "2027-03-03",
+      "time": "19:30",
+      "venue": "Sidestage",
+      "category": "music",
+      "url": "https://www.ticketweb.ca/event/belle-plaine-sidestage-tickets/15101433",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
       "id": "tm:1AoZkf6GkeMuDAd",
       "title": "Project 11 School Day Game | Manitoba Moose vs. Chicago Wolves ",
       "date": "2027-03-04",
@@ -3287,6 +3254,50 @@
       "venue": "Sidestage",
       "category": "music",
       "url": "https://www.ticketweb.ca/event/hello-fiasco-why-sidestage-tickets/14390874",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:1k78vP-6GACNNCf",
+      "title": "Kenny & Dolly - Together Again",
+      "date": "2027-05-10",
+      "time": "19:00",
+      "venue": "Club Regent Event Centre",
+      "category": "music",
+      "url": "https://www.ticketmaster.ca/kenny-dolly-together-again-winnipeg-manitoba-05-10-2027/event/110065847E8E3394",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:1Av7Z_4GknBR6nb",
+      "title": "The Neighbourhood WOURLD TOUR II",
+      "date": "2027-05-11",
+      "time": "19:00",
+      "venue": "Canada Life Centre",
+      "category": "music",
+      "url": "https://www.ticketmaster.ca/the-neighbourhood-wourld-tour-ii-winnipeg-manitoba-05-11-2027/event/1100655ABABC7A98",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1AfxpQd",
+      "title": "Sing Along With Horrible Feeling, Once More! Season 11",
+      "date": "2027-05-11",
+      "time": "19:00",
+      "venue": "The Park Theatre",
+      "category": "date",
+      "url": "https://www.ticketweb.ca/event/sing-along-with-horrible-feeling-the-park-theatre-tickets/14896683",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:16oZkp7PvZA5kF6d",
+      "title": "ONE NIGHT WITH THE KING - Direct from Las Vegas!",
+      "date": "2027-05-13",
+      "time": "19:00",
+      "venue": "Club Regent Event Centre",
+      "category": "music",
+      "url": "https://www.ticketmaster.ca/one-night-with-the-king-direct-winnipeg-manitoba-05-13-2027/event/11006584941A5762",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T03:26:42.885680+00:00",
+  "updated_at": "2026-12-09T20:14:09.992319+00:00",
   "events": [
     {
       "id": "tm:1AoZkfAGkd5GB0t",
@@ -1102,6 +1102,17 @@
       "price": "Check organizer for pricing"
     },
     {
+      "id": "tm:16v7Z_b3FG7cV4U",
+      "title": "NURSE JOHN: AGAINST MEDICAL ADVICE: READMITTED",
+      "date": "2027-01-24",
+      "time": "21:30",
+      "venue": "Burton Cummings Theatre",
+      "category": "date",
+      "url": "https://www.ticketmaster.ca/nurse-john-against-medical-advice-readmitted-winnipeg-manitoba-01-24-2027/event/1100658488B74576",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
       "id": "tm:rZ7HnEZ1A4vzod",
       "title": "Girls’ Night Out - Legally Blonde Movie Screening",
       "date": "2027-01-26",
@@ -1928,12 +1939,12 @@
     },
     {
       "id": "tm:rZ7HnEZ1A47v8S",
-      "title": "Belle Plaine",
+      "title": "Belle Plaine Trio",
       "date": "2027-03-03",
       "time": "19:30",
       "venue": "Sidestage",
       "category": "music",
-      "url": "https://www.ticketweb.ca/event/belle-plaine-sidestage-tickets/15101433",
+      "url": "https://www.ticketweb.ca/event/belle-plaine-trio-sidestage-tickets/15101433",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -3287,17 +3298,6 @@
       "venue": "The Park Theatre",
       "category": "date",
       "url": "https://www.ticketweb.ca/event/sing-along-with-horrible-feeling-the-park-theatre-tickets/14896683",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:16oZkp7PvZA5kF6d",
-      "title": "ONE NIGHT WITH THE KING - Direct from Las Vegas!",
-      "date": "2027-05-13",
-      "time": "19:00",
-      "venue": "Club Regent Event Centre",
-      "category": "music",
-      "url": "https://www.ticketmaster.ca/one-night-with-the-king-direct-winnipeg-manitoba-05-13-2027/event/11006584941A5762",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     }

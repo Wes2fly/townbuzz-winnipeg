@@ -1,28 +1,6 @@
 {
-  "updated_at": "2026-12-10T13:41:22.521636+00:00",
+  "updated_at": "2026-12-11T08:59:15.862123+00:00",
   "events": [
-    {
-      "id": "tm:1AoZkfAGkd5GB0t",
-      "title": "Winnipeg Jets vs. Chicago Blackhawks",
-      "date": "2026-12-10",
-      "time": "19:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/winnipeg-jets-vs-chicago-blackhawks-winnipeg-manitoba-12-10-2026/event/11006505CB33A929",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:rZ7HnEZ1A4eK4N",
-      "title": "PRIVATE EVENT",
-      "date": "2026-12-10",
-      "time": "19:00",
-      "venue": "The Park Theatre",
-      "category": "date",
-      "url": "https://www.ticketweb.ca/event/private-event-the-park-theatre-tickets/15093563",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
     {
       "id": "tm:1778v0G6CXpD4Sa",
       "title": "Grandpa's Home Alone",
@@ -563,6 +541,17 @@
       "price": "Check organizer for pricing"
     },
     {
+      "id": "tm:rZ7HnEZ1A47AFN",
+      "title": "PRIVATE EVENT",
+      "date": "2026-12-30",
+      "time": "19:00",
+      "venue": "The Park Theatre",
+      "category": "date",
+      "url": "https://www.ticketweb.ca/event/private-event-the-park-theatre-tickets/15105223",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
       "id": "tm:16oZkfY_bZAGdAG6",
       "title": "Trooper",
       "date": "2026-12-30",
@@ -636,6 +625,17 @@
       "venue": "Sidestage",
       "category": "music",
       "url": "https://www.ticketweb.ca/event/nye-at-sidestage-w-vapour-sidestage-tickets/14447224",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1A47A-S",
+      "title": "Wackydoodle Dance Party for Kids | New Year’s Day Special",
+      "date": "2027-01-01",
+      "time": "13:30",
+      "venue": "The Park Theatre",
+      "category": "date",
+      "url": "https://www.ticketweb.ca/event/wackydoodle-dance-party-for-kids-the-park-theatre-tickets/15105873",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -2983,6 +2983,17 @@
       "price": "Check organizer for pricing"
     },
     {
+      "id": "tm:16v7Z_brpG7gVeP",
+      "title": "for KING + COUNTRY's 'the most beautiful colours' |The 2027 Arena Tour",
+      "date": "2027-04-13",
+      "time": "19:00",
+      "venue": "Canada Life Centre",
+      "category": "music",
+      "url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-winnipeg-manitoba-04-13-2027/event/1100658796D740A5",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
       "id": "tm:1AoZk4MGkeWhz4C",
       "title": "TOTO - 50th Anniversary Celebration",
       "date": "2027-04-14",
@@ -3089,6 +3100,17 @@
       "venue": "Canada Life Centre",
       "category": "music",
       "url": "https://www.ticketmaster.ca/a-perfect-circle-with-special-guest-winnipeg-manitoba-04-19-2027/event/1100653986EB54E6",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1A47kAK",
+      "title": "Mike Rita | Live Stand-Up Comedy",
+      "date": "2027-04-21",
+      "time": "19:30",
+      "venue": "The Park Theatre",
+      "category": "date",
+      "url": "https://www.ticketweb.ca/event/mike-rita-live-stand-the-park-theatre-tickets/15106153",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -3269,35 +3291,13 @@
       "price": "Check organizer for pricing"
     },
     {
-      "id": "tm:1k78vP-6GACNNCf",
-      "title": "Kenny & Dolly - Together Again",
-      "date": "2027-05-10",
-      "time": "19:00",
-      "venue": "Club Regent Event Centre",
-      "category": "music",
-      "url": "https://www.ticketmaster.ca/kenny-dolly-together-again-winnipeg-manitoba-05-10-2027/event/110065847E8E3394",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:1Av7Z_4GknBR6nb",
-      "title": "The Neighbourhood WOURLD TOUR II",
-      "date": "2027-05-11",
-      "time": "19:00",
-      "venue": "Canada Life Centre",
-      "category": "music",
-      "url": "https://www.ticketmaster.ca/the-neighbourhood-wourld-tour-ii-winnipeg-manitoba-05-11-2027/event/1100655ABABC7A98",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:rZ7HnEZ1AfxpQd",
-      "title": "Sing Along With Horrible Feeling, Once More! Season 11",
-      "date": "2027-05-11",
-      "time": "19:00",
+      "id": "tm:rZ7HnEZ1A47AGN",
+      "title": "Bulletproof Tyger Live at The Park",
+      "date": "2027-05-08",
+      "time": "20:30",
       "venue": "The Park Theatre",
-      "category": "date",
-      "url": "https://www.ticketweb.ca/event/sing-along-with-horrible-feeling-the-park-theatre-tickets/14896683",
+      "category": "music",
+      "url": "https://www.ticketweb.ca/event/bulletproof-tyger-live-at-the-the-park-theatre-tickets/15105323",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     }

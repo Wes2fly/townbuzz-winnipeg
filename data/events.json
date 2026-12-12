@@ -1,39 +1,6 @@
 {
-  "updated_at": "2026-12-11T08:59:15.862123+00:00",
+  "updated_at": "2026-12-12T05:27:18.558942+00:00",
   "events": [
-    {
-      "id": "tm:1778v0G6CXpD4Sa",
-      "title": "Grandpa's Home Alone",
-      "date": "2026-12-11",
-      "time": "18:00",
-      "venue": "Destination Dinner Stage",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/grandpas-home-alone-winnipeg-manitoba-12-11-2026/event/110064EF96ED5CC9",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:rZ7HnEZ1Af8zf0",
-      "title": "Punk Rock Fundraiser Show for Sam",
-      "date": "2026-12-11",
-      "time": "19:50",
-      "venue": "Sidestage",
-      "category": "music",
-      "url": "https://www.ticketweb.ca/event/punk-rock-fundraiser-show-for-sidestage-tickets/14438524",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:1Av7Z_fGkDFTxsl",
-      "title": "JP Hoe Hoe Hoe, Presented by Winnipeg Folk Fest",
-      "date": "2026-12-11",
-      "time": "20:00",
-      "venue": "Burton Cummings Theatre",
-      "category": "music",
-      "url": "https://www.ticketmaster.ca/jp-hoe-hoe-hoe-presented-by-winnipeg-manitoba-12-11-2026/event/1100654EC8FE2C6B",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
     {
       "id": "tm:1AoZkf6GkegwnDf",
       "title": "Epic Fun Day | Manitoba Moose vs. Iowa Wild ",
@@ -181,7 +148,7 @@
       "id": "tm:rZ7HnEZ1A4vfAS",
       "title": "The Holiday — Christmas Date Night 20th Anniversary Screening",
       "date": "2026-12-15",
-      "time": "18:15",
+      "time": "19:15",
       "venue": "The Park Theatre",
       "category": "date",
       "url": "https://www.ticketweb.ca/event/the-holiday-christmas-date-the-park-theatre-tickets/15054173",
@@ -3298,6 +3265,39 @@
       "venue": "The Park Theatre",
       "category": "music",
       "url": "https://www.ticketweb.ca/event/bulletproof-tyger-live-at-the-the-park-theatre-tickets/15105323",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:1k78vP-6GACNNCf",
+      "title": "Kenny & Dolly - Together Again",
+      "date": "2027-05-10",
+      "time": "19:00",
+      "venue": "Club Regent Event Centre",
+      "category": "music",
+      "url": "https://www.ticketmaster.ca/kenny-dolly-together-again-winnipeg-manitoba-05-10-2027/event/110065847E8E3394",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:1Av7Z_4GknBR6nb",
+      "title": "The Neighbourhood WOURLD TOUR II",
+      "date": "2027-05-11",
+      "time": "19:00",
+      "venue": "Canada Life Centre",
+      "category": "music",
+      "url": "https://www.ticketmaster.ca/the-neighbourhood-wourld-tour-ii-winnipeg-manitoba-05-11-2027/event/1100655ABABC7A98",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1AfxpQd",
+      "title": "Sing Along With Horrible Feeling, Once More! Season 11",
+      "date": "2027-05-11",
+      "time": "19:00",
+      "venue": "The Park Theatre",
+      "category": "date",
+      "url": "https://www.ticketweb.ca/event/sing-along-with-horrible-feeling-the-park-theatre-tickets/14896683",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     }

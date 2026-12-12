@@ -1,28 +1,6 @@
 {
-  "updated_at": "2026-12-12T05:27:18.558942+00:00",
+  "updated_at": "2026-12-12T21:47:08.047795+00:00",
   "events": [
-    {
-      "id": "tm:1AoZkf6GkegwnDf",
-      "title": "Epic Fun Day | Manitoba Moose vs. Iowa Wild ",
-      "date": "2026-12-12",
-      "time": "14:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/epic-fun-day-manitoba-moose-vs-winnipeg-manitoba-12-12-2026/event/11006507B5CAAED4",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:Z7r9jZ1A7JFCK",
-      "title": "Manitoba Moose vs. Iowa Wild",
-      "date": "2026-12-12",
-      "time": "14:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JFCK",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
     {
       "id": "tm:1778v0G6CXpDgSo",
       "title": "Grandpa's Home Alone",
@@ -49,7 +27,7 @@
       "id": "tm:rZ7HnEZ1A4vfjd",
       "title": "The JP Hoe Hoe Hoe After Party",
       "date": "2026-12-12",
-      "time": "21:30",
+      "time": "22:30",
       "venue": "The Park Theatre",
       "category": "music",
       "url": "https://www.ticketweb.ca/event/the-jp-hoe-hoe-hoe-the-park-theatre-tickets/15054703",
@@ -3298,6 +3276,28 @@
       "venue": "The Park Theatre",
       "category": "date",
       "url": "https://www.ticketweb.ca/event/sing-along-with-horrible-feeling-the-park-theatre-tickets/14896683",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:16oZkp7PvZA5kF6d",
+      "title": "ONE NIGHT WITH THE KING - Direct from Las Vegas!",
+      "date": "2027-05-13",
+      "time": "19:00",
+      "venue": "Club Regent Event Centre",
+      "category": "music",
+      "url": "https://www.ticketmaster.ca/one-night-with-the-king-direct-winnipeg-manitoba-05-13-2027/event/11006584941A5762",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:1k78vP-UGACbvtQ",
+      "title": "honestav",
+      "date": "2027-05-13",
+      "time": "20:00",
+      "venue": "Burton Cummings Theatre",
+      "category": "music",
+      "url": "https://www.ticketmaster.ca/honestav-winnipeg-manitoba-05-13-2027/event/110065876E601A5A",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     }

@@ -1,39 +1,6 @@
 {
-  "updated_at": "2026-12-12T21:47:08.047795+00:00",
+  "updated_at": "2026-12-13T12:21:42.582217+00:00",
   "events": [
-    {
-      "id": "tm:1778v0G6CXpDgSo",
-      "title": "Grandpa's Home Alone",
-      "date": "2026-12-12",
-      "time": "18:00",
-      "venue": "Destination Dinner Stage",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/grandpas-home-alone-winnipeg-manitoba-12-12-2026/event/110064EF96EF5CD1",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:1Av7Z_fGkDaZesw",
-      "title": "JP Hoe Hoe Hoe, Presented by Winnipeg Folk Fest",
-      "date": "2026-12-12",
-      "time": "20:00",
-      "venue": "Burton Cummings Theatre",
-      "category": "music",
-      "url": "https://www.ticketmaster.ca/jp-hoe-hoe-hoe-presented-by-winnipeg-manitoba-12-12-2026/event/1100654EC9002C72",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:rZ7HnEZ1A4vfjd",
-      "title": "The JP Hoe Hoe Hoe After Party",
-      "date": "2026-12-12",
-      "time": "22:30",
-      "venue": "The Park Theatre",
-      "category": "music",
-      "url": "https://www.ticketweb.ca/event/the-jp-hoe-hoe-hoe-the-park-theatre-tickets/15054703",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
     {
       "id": "tm:rZ7HnEZ1A4vIPN",
       "title": "Living Music Winnipeg: Winter Recital",
@@ -3298,6 +3265,39 @@
       "venue": "Burton Cummings Theatre",
       "category": "music",
       "url": "https://www.ticketmaster.ca/honestav-winnipeg-manitoba-05-13-2027/event/110065876E601A5A",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:Z7r9jZ1A70k4z",
+      "title": "Brian Cox",
+      "date": "2027-05-14",
+      "time": "20:00",
+      "venue": "Centennial Concert Hall",
+      "category": "date",
+      "url": "https://www.ticketmaster.ca/event/Z7r9jZ1A70k4z",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:Z7r9jZ1AAekjy",
+      "title": "The Rock Orchestra",
+      "date": "2027-05-15",
+      "time": "19:30",
+      "venue": "Centennial Concert Hall",
+      "category": "music",
+      "url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAekjy",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:1av7Z_b39P4ZdG8k",
+      "title": "The Fab Four - The Ultimate Tribute",
+      "date": "2027-05-16",
+      "time": "19:00",
+      "venue": "Club Regent Event Centre",
+      "category": "music",
+      "url": "https://www.ticketmaster.ca/the-fab-four-the-ultimate-tribute-winnipeg-manitoba-05-16-2027/event/1100658497955BF5",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     }

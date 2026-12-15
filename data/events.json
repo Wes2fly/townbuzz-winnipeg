@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-14T07:29:09.059109+00:00",
+  "updated_at": "2026-12-15T09:44:43.188711+00:00",
   "events": [
-    {
-      "id": "tm:rZ7HnEZ1Af8dA0",
-      "title": "The Griswold Christmas Party - National Lampoon’s Christmas Vacation",
-      "date": "2026-12-14",
-      "time": "18:15",
-      "venue": "The Park Theatre",
-      "category": "date",
-      "url": "https://www.ticketweb.ca/event/the-griswold-christmas-party-the-park-theatre-tickets/14403164",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
     {
       "id": "tm:rZ7HnEZ1A4vfAS",
       "title": "The Holiday — Christmas Date Night 20th Anniversary Screening",
@@ -988,6 +977,17 @@
       "venue": "Canada Life Centre",
       "category": "date",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JFCo",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1A47Kpd",
+      "title": "Courriers | GMH | Low Fuel | Arrivist",
+      "date": "2027-01-29",
+      "time": "21:00",
+      "venue": "Sidestage",
+      "category": "music",
+      "url": "https://www.ticketweb.ca/event/courriers-gmh-low-sidestage-tickets/15113583",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -2466,6 +2466,17 @@
       "price": "Check organizer for pricing"
     },
     {
+      "id": "tm:1Av7Z_bGkl25quN",
+      "title": "Gwenifer Raymond, presented by Winnipeg Folk Festival",
+      "date": "2027-03-30",
+      "time": "20:00",
+      "venue": "West End Cultural Centre",
+      "category": "music",
+      "url": "https://www.ticketmaster.ca/gwenifer-raymond-presented-by-winnipeg-folk-winnipeg-manitoba-03-30-2027/event/1100658ACF2DD363",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
       "id": "tm:1Av7Z_pGkUEcbjV",
       "title": "The Mavericks & Friends",
       "date": "2027-03-31",
@@ -3005,6 +3016,17 @@
       "price": "Check organizer for pricing"
     },
     {
+      "id": "tm:1Av7Z_bGkmC7gbP",
+      "title": "Tom Petty's Full Moon Fever presented by GloveBoxGold",
+      "date": "2027-04-24",
+      "time": "20:00",
+      "venue": "Burton Cummings Theatre",
+      "category": "music",
+      "url": "https://www.ticketmaster.ca/tom-pettys-full-moon-fever-presented-winnipeg-manitoba-04-24-2027/event/1100658B8E135625",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
       "id": "tm:16oZk4Pj3ZAGe8aG",
       "title": "Taylor Made Dreams",
       "date": "2027-04-25",
@@ -3012,6 +3034,17 @@
       "venue": "Destination Dinner Stage",
       "category": "date",
       "url": "https://www.ticketmaster.ca/taylor-made-dreams-winnipeg-manitoba-04-25-2027/event/11006565712B1F8B",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1A4eaPK",
+      "title": "CARNIFEX",
+      "date": "2027-04-27",
+      "time": "18:30",
+      "venue": "The Park Theatre",
+      "category": "music",
+      "url": "https://www.ticketweb.ca/event/carnifex-the-park-theatre-tickets/15089953",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -3265,39 +3298,6 @@
       "venue": "The Park Theatre",
       "category": "music",
       "url": "https://www.ticketweb.ca/event/authority-zero-belvedere-the-the-park-theatre-tickets/14449344",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:1AoZk4FGkdCS5Bd",
-      "title": "Gianmarco Soresi : The Misery Loves Tour",
-      "date": "2027-05-28",
-      "time": "19:00",
-      "venue": "Club Regent Event Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/gianmarco-soresi-the-misery-loves-tour-winnipeg-manitoba-05-28-2027/event/11006548CECCBE83",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:1k78vPbEGAGG38F",
-      "title": "David Cross - Fake Joy World Tour",
-      "date": "2027-05-29",
-      "time": "20:00",
-      "venue": "Burton Cummings Theatre",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/david-cross-fake-joy-world-tour-winnipeg-manitoba-05-29-2027/event/110065627C312408",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:rZ7HnEZ1Afoeuf",
-      "title": "Bodyjar",
-      "date": "2027-06-01",
-      "time": "19:30",
-      "venue": "Sidestage",
-      "category": "music",
-      "url": "https://www.ticketweb.ca/event/bodyjar-sidestage-tickets/14442354",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     }

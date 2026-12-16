@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T16:51:29.306294+00:00",
+  "updated_at": "2026-12-16T23:51:01.654147+00:00",
   "events": [
     {
       "id": "tm:rZ7HnEZ1AfuAu7",
@@ -14,12 +14,12 @@
     },
     {
       "id": "tm:rZ7HnEZ1A4eZ0d",
-      "title": "ICEMAKERS - Documentary Premiere",
+      "title": "*SEATS SOLD OUT* ICEMAKERS - Documentary Premiere",
       "date": "2026-12-16",
       "time": "20:00",
       "venue": "Sidestage",
       "category": "music",
-      "url": "https://www.ticketweb.ca/event/icemakers-documentary-premiere-sidestage-tickets/15080903",
+      "url": "https://www.ticketweb.ca/event/seats-sold-out-icemakers-sidestage-tickets/15080903",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -86,17 +86,6 @@
       "venue": "Canada Life Centre",
       "category": "date",
       "url": "https://www.ticketmaster.ca/holiday-game-manitoba-moose-vs-rockford-winnipeg-manitoba-12-18-2026/event/11006507B5D5AEE8",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:Z7r9jZ1A7JFCF",
-      "title": "Manitoba Moose vs. Rockford IceHogs",
-      "date": "2026-12-18",
-      "time": "19:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JFCF",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -310,17 +299,6 @@
       "price": "Check organizer for pricing"
     },
     {
-      "id": "tm:Z7r9jZ1AAZfPK",
-      "title": "Manitoba Moose vs. Abbotsford Canucks",
-      "date": "2026-12-29",
-      "time": "19:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZfPK",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
       "id": "tm:rZ7HnEZ1A47AFN",
       "title": "PRIVATE EVENT",
       "date": "2026-12-30",
@@ -350,17 +328,6 @@
       "venue": "Canada Life Centre",
       "category": "date",
       "url": "https://www.ticketmaster.ca/new-years-eve-manitoba-moose-vs-winnipeg-manitoba-12-31-2026/event/11006507B302AA87",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:Z7r9jZ1A7JFCA",
-      "title": "Manitoba Moose vs. Abbotsford Canucks",
-      "date": "2026-12-31",
-      "time": "16:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JFCA",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -416,17 +383,6 @@
       "venue": "Canada Life Centre",
       "category": "date",
       "url": "https://www.ticketmaster.ca/bobblehead-game-manitoba-moose-vs-calgary-winnipeg-manitoba-01-01-2027/event/11006507B4F5AD97",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:Z7r9jZ1A7JFC_",
-      "title": "Manitoba Moose vs. Calgary Wranglers",
-      "date": "2027-01-01",
-      "time": "19:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JFC_",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -493,17 +449,6 @@
       "venue": "Canada Life Centre",
       "category": "date",
       "url": "https://www.ticketmaster.ca/star-wars-game-manitoba-moose-vs-winnipeg-manitoba-01-03-2027/event/11006507B597AE83",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:Z7r9jZ1AAZfPf",
-      "title": "Manitoba Moose vs. Calgary Wranglers",
-      "date": "2027-01-03",
-      "time": "14:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZfPf",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -607,17 +552,6 @@
       "price": "Check organizer for pricing"
     },
     {
-      "id": "tm:Z7r9jZ1A7JFCk",
-      "title": "Manitoba Moose vs. Texas Stars",
-      "date": "2027-01-08",
-      "time": "19:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JFCk",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
       "id": "tm:rZ7HnEZ1A4vs-d",
       "title": "The Great Plains | Strange & Unusual | Floral Green",
       "date": "2027-01-08",
@@ -691,17 +625,6 @@
       "venue": "Canada Life Centre",
       "category": "date",
       "url": "https://www.ticketmaster.ca/moosemania-manitoba-moose-vs-texas-stars-winnipeg-manitoba-01-10-2027/event/11006507B500ADA7",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:Z7r9jZ1A7JFC7",
-      "title": "Manitoba Moose vs. Texas Stars",
-      "date": "2027-01-10",
-      "time": "14:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JFC7",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -915,17 +838,6 @@
       "price": "Check organizer for pricing"
     },
     {
-      "id": "tm:Z7r9jZ1A7JFCo",
-      "title": "Manitoba Moose vs. Milwaukee Admirals",
-      "date": "2027-01-29",
-      "time": "19:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JFCo",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
       "id": "tm:rZ7HnEZ1A47Kpd",
       "title": "Courriers | GMH | Low Fuel | Arrivist",
       "date": "2027-01-29",
@@ -977,17 +889,6 @@
       "venue": "Canada Life Centre",
       "category": "date",
       "url": "https://www.ticketmaster.ca/minor-hockey-weekend-manitoba-moose-vs-winnipeg-manitoba-01-31-2027/event/11006507B506ADB2",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:Z7r9jZ1A7JFCa",
-      "title": "Manitoba Moose vs. Milwaukee Admirals",
-      "date": "2027-01-31",
-      "time": "14:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JFCa",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -1223,17 +1124,6 @@
       "price": "Check organizer for pricing"
     },
     {
-      "id": "tm:Z7r9jZ1AAZfP4",
-      "title": "Manitoba Moose vs. Laval Rocket",
-      "date": "2027-02-13",
-      "time": "14:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZfP4",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
       "id": "tm:1Av7Z_4GkURItLL",
       "title": "Taylor Made Dreams",
       "date": "2027-02-13",
@@ -1285,17 +1175,6 @@
       "venue": "Canada Life Centre",
       "category": "date",
       "url": "https://www.ticketmaster.ca/super-hero-day-manitoba-moose-vs-winnipeg-manitoba-02-15-2027/event/11006507B3B6AB93",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:Z7r9jZ1A7JFC8",
-      "title": "Manitoba Moose vs. Laval Rocket",
-      "date": "2027-02-15",
-      "time": "14:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JFC8",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -1377,17 +1256,6 @@
       "price": "Check organizer for pricing"
     },
     {
-      "id": "tm:Z7r9jZ1AAZfPp",
-      "title": "Manitoba Moose vs. Milwaukee Admirals",
-      "date": "2027-02-18",
-      "time": "19:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZfPp",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
       "id": "tm:rZ7HnEZ1AfuK47",
       "title": "Grunge for Heart: A Heart & Stroke Foundation Benefit Concert",
       "date": "2027-02-18",
@@ -1461,17 +1329,6 @@
       "venue": "Canada Life Centre",
       "category": "date",
       "url": "https://www.ticketmaster.ca/autism-acceptance-manitoba-moose-vs-milwaukee-winnipeg-manitoba-02-20-2027/event/11006507B510ADC8",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:Z7r9jZ1A7JFCp",
-      "title": "Manitoba Moose vs. Milwaukee Admirals",
-      "date": "2027-02-20",
-      "time": "14:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JFCp",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -1751,17 +1608,6 @@
       "price": "Check organizer for pricing"
     },
     {
-      "id": "tm:Z7r9jZ1AAZfP9",
-      "title": "Manitoba Moose vs. Chicago Wolves",
-      "date": "2027-03-04",
-      "time": "10:30",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZfP9",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
       "id": "tm:1Av7Z_4GkUmZypX",
       "title": "Taylor Made Dreams",
       "date": "2027-03-04",
@@ -1824,17 +1670,6 @@
       "venue": "Canada Life Centre",
       "category": "date",
       "url": "https://www.ticketmaster.ca/yager-bobblehead-game-manitoba-moose-vs-winnipeg-manitoba-03-06-2027/event/11006507B516ADCD",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:Z7r9jZ1A7JFC3",
-      "title": "Manitoba Moose vs. Chicago Wolves",
-      "date": "2027-03-06",
-      "time": "14:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JFC3",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -2037,17 +1872,6 @@
       "price": "Check organizer for pricing"
     },
     {
-      "id": "tm:rZ7HnEZ1AfuE0f",
-      "title": "Jeff Martin (The Tea Party): Exile and The Kingdom 21st Anniversary Tour",
-      "date": "2027-03-12",
-      "time": "19:00",
-      "venue": "Sidestage",
-      "category": "music",
-      "url": "https://www.ticketweb.ca/event/jeff-martin-the-tea-party-sidestage-tickets/14367914",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
       "id": "tm:1Av7Z_pGkmE7UHx",
       "title": "Charley Crockett",
       "date": "2027-03-12",
@@ -2055,6 +1879,17 @@
       "venue": "Burton Cummings Theatre",
       "category": "music",
       "url": "https://www.ticketmaster.ca/charley-crockett-winnipeg-manitoba-03-12-2027/event/1100656BA7136F22",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1AfuE0f",
+      "title": "*SOLD OUT* Jeff Martin (The Tea Party)",
+      "date": "2027-03-12",
+      "time": "20:00",
+      "venue": "Sidestage",
+      "category": "music",
+      "url": "https://www.ticketweb.ca/event/sold-out-jeff-martin-the-sidestage-tickets/14367914",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -2147,17 +1982,6 @@
       "price": "Check organizer for pricing"
     },
     {
-      "id": "tm:Z7r9jZ1A7JFCb",
-      "title": "Manitoba Moose vs. Bakersfield Condors",
-      "date": "2027-03-16",
-      "time": "19:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JFCb",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
       "id": "tm:1AoZkf6GkeM8lA-",
       "title": "St. Patrick's Day | Manitoba Moose vs. Bakersfield Condors ",
       "date": "2027-03-17",
@@ -2165,17 +1989,6 @@
       "venue": "Canada Life Centre",
       "category": "date",
       "url": "https://www.ticketmaster.ca/st-patricks-day-manitoba-moose-vs-winnipeg-manitoba-03-17-2027/event/11006507B742B161",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:Z7r9jZ1AAZfPb",
-      "title": "Manitoba Moose vs. Bakersfield Condors",
-      "date": "2027-03-17",
-      "time": "19:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZfPb",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -2246,17 +2059,6 @@
       "price": "Check organizer for pricing"
     },
     {
-      "id": "tm:Z7r9jZ1A7JF8Z",
-      "title": "Manitoba Moose vs. Iowa Wild",
-      "date": "2027-03-19",
-      "time": "19:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JF8Z",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
       "id": "tm:1AoZkfAGkd1YnxC",
       "title": "Country Night | Winnipeg Jets vs. Columbus Blue Jackets",
       "date": "2027-03-20",
@@ -2308,17 +2110,6 @@
       "venue": "Canada Life Centre",
       "category": "date",
       "url": "https://www.ticketmaster.ca/high-school-moosical-2-manitoba-moose-winnipeg-manitoba-03-21-2027/event/11006507B51CADD4",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:Z7r9jZ1A7JFCf",
-      "title": "Manitoba Moose vs. Iowa Wild",
-      "date": "2027-03-21",
-      "time": "14:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JFCf",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -2730,17 +2521,6 @@
       "price": "Check organizer for pricing"
     },
     {
-      "id": "tm:Z7r9jZ1A7JFC6",
-      "title": "Manitoba Moose vs. Grand Rapids Griffins",
-      "date": "2027-04-10",
-      "time": "14:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JFC6",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
       "id": "tm:1Av7Z_4GkURc_LB",
       "title": "Taylor Made Dreams",
       "date": "2027-04-10",
@@ -2770,17 +2550,6 @@
       "venue": "Canada Life Centre",
       "category": "date",
       "url": "https://www.ticketmaster.ca/fan-appreciation-manitoba-moose-vs-grand-winnipeg-manitoba-04-11-2027/event/11006507B3BCAB9C",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:Z7r9jZ1AAZfP_",
-      "title": "Manitoba Moose vs. Grand Rapids Griffins",
-      "date": "2027-04-11",
-      "time": "14:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZfP_",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -3298,6 +3067,237 @@
       "venue": "Club Regent Event Centre",
       "category": "date",
       "url": "https://www.ticketmaster.ca/australias-thunder-from-down-under-winnipeg-manitoba-05-21-2027/event/11006584A3046CFE",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:1AoZkp7GkeNvUVd",
+      "title": "Australias Thunder From Down Under",
+      "date": "2027-05-22",
+      "time": "20:00",
+      "venue": "Club Regent Event Centre",
+      "category": "date",
+      "url": "https://www.ticketmaster.ca/australias-thunder-from-down-under-winnipeg-manitoba-05-22-2027/event/11006584A3076D03",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1Afoau7",
+      "title": "Authority Zero & Belvedere *The Park Theatre*",
+      "date": "2027-05-23",
+      "time": "19:30",
+      "venue": "The Park Theatre",
+      "category": "music",
+      "url": "https://www.ticketweb.ca/event/authority-zero-belvedere-the-the-park-theatre-tickets/14449344",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:1AoZk4FGkdCS5Bd",
+      "title": "Gianmarco Soresi : The Misery Loves Tour",
+      "date": "2027-05-28",
+      "time": "19:00",
+      "venue": "Club Regent Event Centre",
+      "category": "date",
+      "url": "https://www.ticketmaster.ca/gianmarco-soresi-the-misery-loves-tour-winnipeg-manitoba-05-28-2027/event/11006548CECCBE83",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:Z7r9jZ1AAASuS",
+      "title": "Winnipeg Blue Bombers vs. BC Lions",
+      "date": "2027-05-29",
+      "time": "18:00",
+      "venue": "Princess Auto Stadium",
+      "category": "date",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAASuS",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:1k78vPbEGAGG38F",
+      "title": "David Cross - Fake Joy World Tour",
+      "date": "2027-05-29",
+      "time": "20:00",
+      "venue": "Burton Cummings Theatre",
+      "category": "date",
+      "url": "https://www.ticketmaster.ca/david-cross-fake-joy-world-tour-winnipeg-manitoba-05-29-2027/event/110065627C312408",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1Afoeuf",
+      "title": "Bodyjar",
+      "date": "2027-06-01",
+      "time": "19:30",
+      "venue": "Sidestage",
+      "category": "music",
+      "url": "https://www.ticketweb.ca/event/bodyjar-sidestage-tickets/14442354",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1AfoeA0",
+      "title": "Ty Segall",
+      "date": "2027-06-02",
+      "time": "20:00",
+      "venue": "The Park Theatre",
+      "category": "music",
+      "url": "https://www.ticketweb.ca/event/ty-segall-the-park-theatre-tickets/14442164",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1Afoaf7",
+      "title": "Sami Landri - SAMI PARTY",
+      "date": "2027-06-03",
+      "time": "21:00",
+      "venue": "The Park Theatre",
+      "category": "date",
+      "url": "https://www.ticketweb.ca/event/sami-landri-sami-the-park-theatre-tickets/14449504",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:1AoZkpFGkeE49go",
+      "title": "Planet KPOP",
+      "date": "2027-06-04",
+      "time": "18:00",
+      "venue": "Burton Cummings Theatre",
+      "category": "music",
+      "url": "https://www.ticketmaster.ca/planet-kpop-winnipeg-manitoba-06-04-2027/event/11006588A7557D51",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:1k78vP-FGAGR7lR",
+      "title": "Zarna Garg - THE MILLION DOLLAR EXCUSES TOUR",
+      "date": "2027-06-05",
+      "time": "19:00",
+      "venue": "Burton Cummings Theatre",
+      "category": "date",
+      "url": "https://www.ticketmaster.ca/zarna-garg-the-million-dollar-excuses-winnipeg-manitoba-06-05-2027/event/110065848CBC4AEF",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:1Av7Z_bGkBIc67P",
+      "title": "The Inclines - Sweet Dreams Of Patsy Cline",
+      "date": "2027-06-06",
+      "time": "14:00",
+      "venue": "Club Regent Event Centre",
+      "category": "music",
+      "url": "https://www.ticketmaster.ca/the-inclines-sweet-dreams-of-patsy-winnipeg-manitoba-06-06-2027/event/1100658EA8B47125",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:1778v0G61BBzEug",
+      "title": "Matt Mathews - Not What I Ordered Tour",
+      "date": "2027-06-10",
+      "time": "19:00",
+      "venue": "Club Regent Event Centre",
+      "category": "date",
+      "url": "https://www.ticketmaster.ca/matt-mathews-not-what-i-ordered-winnipeg-manitoba-06-10-2027/event/110064AEBAE27375",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:1Av7Z_KGkM6ZhV_",
+      "title": "Matt Mathews - Not What I Ordered Tour",
+      "date": "2027-06-10",
+      "time": "22:00",
+      "venue": "Club Regent Event Centre",
+      "category": "date",
+      "url": "https://www.ticketmaster.ca/matt-mathews-not-what-i-ordered-winnipeg-manitoba-06-10-2027/event/1100653DC701BD19",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:Z7r9jZ1AAkkx3",
+      "title": "Winnipeg Blue Bombers vs. Hamilton Tiger-Cats",
+      "date": "2027-06-11",
+      "time": "19:30",
+      "venue": "Princess Auto Stadium",
+      "category": "date",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkkx3",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:1Av7Z_KGkM5UGQp",
+      "title": "Rumours - The Ultimate Fleetwood Mac Tribute Show",
+      "date": "2027-06-12",
+      "time": "19:00",
+      "venue": "Club Regent Event Centre",
+      "category": "music",
+      "url": "https://www.ticketmaster.ca/rumours-the-ultimate-fleetwood-mac-tribute-winnipeg-manitoba-06-12-2027/event/1100653DCBD8C696",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1A4eFbK",
+      "title": "Jessi Cruickshank DJ's: Evening Club - A Dance Party - 7-10 PM",
+      "date": "2027-06-18",
+      "time": "19:00",
+      "venue": "The Park Theatre",
+      "category": "date",
+      "url": "https://www.ticketweb.ca/event/jessi-cruickshank-djs-evening-club-the-park-theatre-tickets/15088613",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1A47K4N",
+      "title": "Ruzz Guitar's Blues Revue",
+      "date": "2027-06-20",
+      "time": "20:30",
+      "venue": "Sidestage",
+      "category": "music",
+      "url": "https://www.ticketweb.ca/event/ruzz-guitars-blues-revue-sidestage-tickets/15113563",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:1Av7Z_KGkUwvt3J",
+      "title": "Winnipeg Beatlemania!",
+      "date": "2027-06-24",
+      "time": "19:30",
+      "venue": "Burton Cummings Theatre",
+      "category": "music",
+      "url": "https://www.ticketmaster.ca/winnipeg-beatlemania-winnipeg-manitoba-06-24-2027/event/1100653DB20694A6",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:Z7r9jZ1AAkkx8",
+      "title": "Winnipeg Blue Bombers vs. Calgary Stampeders",
+      "date": "2027-06-24",
+      "time": "19:30",
+      "venue": "Princess Auto Stadium",
+      "category": "date",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkkx8",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1A4vpbS",
+      "title": "Thank You for the Music – A Musical Tribute to ABBA",
+      "date": "2027-06-25",
+      "time": "20:00",
+      "venue": "The Park Theatre",
+      "category": "music",
+      "url": "https://www.ticketweb.ca/event/thank-you-for-the-music-the-park-theatre-tickets/15056633",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:Z7r9jZ1AAkkxF",
+      "title": "Winnipeg Blue Bombers vs. Toronto Argonauts",
+      "date": "2027-07-08",
+      "time": "19:30",
+      "venue": "Princess Auto Stadium",
+      "category": "date",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkkxF",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     }

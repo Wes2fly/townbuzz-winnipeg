@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:13:15.932139+00:00",
+  "updated_at": "2026-12-18T21:42:11.361274+00:00",
   "events": [
     {
       "id": "tm:1Av7Z_pGknDobMV",
@@ -46,17 +46,6 @@
       "price": "Check organizer for pricing"
     },
     {
-      "id": "tm:rZ7HnEZ1AfuwA7",
-      "title": "The Winnipeg Comedy Showcase, Jared Story Your Host Chad Anderson, Spencer Adamus, Kristen Einarson, Milan Horanski, Evan Lowes, Spencer Kelly",
-      "date": "2026-12-19",
-      "time": "18:00",
-      "venue": "The Park Theatre",
-      "category": "date",
-      "url": "https://www.ticketweb.ca/event/the-winnipeg-comedy-showcase-jared-the-park-theatre-tickets/14372144",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
       "id": "tm:1AoZkfAGkdag1qA",
       "title": "Holiday Weekend | Winnipeg Jets vs. Dallas Stars",
       "date": "2026-12-19",
@@ -64,6 +53,17 @@
       "venue": "Canada Life Centre",
       "category": "date",
       "url": "https://www.ticketmaster.ca/holiday-weekend-winnipeg-jets-vs-dallas-winnipeg-manitoba-12-19-2026/event/11006505C9D4A745",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1AfuwA7",
+      "title": "The Winnipeg Comedy Showcase, Jared Story Your Host Chad Anderson, Spencer Adamus, Kristen Einarson, Milan Horanski, Evan Lowes, Spencer Kelly",
+      "date": "2026-12-19",
+      "time": "19:00",
+      "venue": "The Park Theatre",
+      "category": "date",
+      "url": "https://www.ticketweb.ca/event/the-winnipeg-comedy-showcase-jared-the-park-theatre-tickets/14372144",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -126,7 +126,7 @@
       "id": "tm:rZ7HnEZ1AfC4vV",
       "title": "Northshore & Rivers — Album Release Concert",
       "date": "2026-12-20",
-      "time": "19:00",
+      "time": "20:00",
       "venue": "The Park Theatre",
       "category": "music",
       "url": "https://www.ticketweb.ca/event/northshore-rivers-album-the-park-theatre-tickets/14395074",
@@ -148,7 +148,7 @@
       "id": "tm:rZ7HnEZ1AfF-ff",
       "title": "Sookram's Double Feature: Die Hard & Fifth Element",
       "date": "2026-12-22",
-      "time": "17:30",
+      "time": "18:30",
       "venue": "The Park Theatre",
       "category": "date",
       "url": "https://www.ticketweb.ca/event/sookrams-double-feature-die-hard-the-park-theatre-tickets/14221514",
@@ -354,17 +354,6 @@
       "price": "Check organizer for pricing"
     },
     {
-      "id": "tm:rZ7HnEZ1Af86Of",
-      "title": "Paul Rabliauskas Live Comedy Show",
-      "date": "2027-01-02",
-      "time": "19:00",
-      "venue": "The Park Theatre",
-      "category": "date",
-      "url": "https://www.ticketweb.ca/event/paul-rabliauskas-live-comedy-show-the-park-theatre-tickets/14407814",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
       "id": "tm:16oZkft0gZA2kd7F",
       "title": "Toque",
       "date": "2027-01-02",
@@ -372,6 +361,17 @@
       "venue": "Club Regent Event Centre",
       "category": "music",
       "url": "https://www.ticketmaster.ca/toque-winnipeg-manitoba-01-02-2027/event/11006529935E5237",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1Af86Of",
+      "title": "Paul Rabliauskas Live Comedy Show",
+      "date": "2027-01-02",
+      "time": "20:00",
+      "venue": "The Park Theatre",
+      "category": "date",
+      "url": "https://www.ticketweb.ca/event/paul-rabliauskas-live-comedy-show-the-park-theatre-tickets/14407814",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -511,7 +511,7 @@
       "id": "tm:rZ7HnEZ1Af8S1f",
       "title": "HAVS — art of burning: The Experience",
       "date": "2027-01-08",
-      "time": "20:00",
+      "time": "21:00",
       "venue": "The Park Theatre",
       "category": "music",
       "url": "https://www.ticketweb.ca/event/havs-art-of-burning-the-park-theatre-tickets/14433294",
@@ -544,7 +544,7 @@
       "id": "tm:rZ7HnEZ1Af8dv0",
       "title": "12 Months of Mayhem",
       "date": "2027-01-09",
-      "time": "19:00",
+      "time": "20:00",
       "venue": "The Park Theatre",
       "category": "date",
       "url": "https://www.ticketweb.ca/event/12-months-of-mayhem-the-park-theatre-tickets/14403064",
@@ -588,7 +588,7 @@
       "id": "tm:rZ7HnEZ1AfCoO0",
       "title": "Sookram's Feature Night - Phantom of the Paradise",
       "date": "2027-01-11",
-      "time": "18:00",
+      "time": "19:00",
       "venue": "The Park Theatre",
       "category": "date",
       "url": "https://www.ticketweb.ca/event/sookrams-feature-night-the-park-theatre-tickets/14391824",
@@ -654,7 +654,7 @@
       "id": "tm:rZ7HnEZ1Af8M00",
       "title": "Bed of Roses - Bon Jovi Tribute, Renegade - Styx Tribute",
       "date": "2027-01-16",
-      "time": "19:00",
+      "time": "20:00",
       "venue": "The Park Theatre",
       "category": "music",
       "url": "https://www.ticketweb.ca/event/bed-of-roses-the-park-theatre-tickets/14437924",
@@ -665,7 +665,7 @@
       "id": "tm:rZ7HnEZ1AfCox7",
       "title": "Sookram's Double Feature: Labyrinth (1986) & The Princess Bride (1987)",
       "date": "2027-01-19",
-      "time": "17:30",
+      "time": "18:30",
       "venue": "The Park Theatre",
       "category": "family",
       "url": "https://www.ticketweb.ca/event/sookrams-double-feature-labyrinth-1986-the-park-theatre-tickets/14391884",
@@ -753,7 +753,7 @@
       "id": "tm:rZ7HnEZ1A4vzod",
       "title": "Girls’ Night Out - Legally Blonde Movie Screening",
       "date": "2027-01-26",
-      "time": "18:15",
+      "time": "19:15",
       "venue": "The Park Theatre",
       "category": "date",
       "url": "https://www.ticketweb.ca/event/girls-night-out-the-park-theatre-tickets/15078443",
@@ -797,7 +797,7 @@
       "id": "tm:rZ7HnEZ1A4vS-d",
       "title": "AGRARIAN AFTER DARK: Growing a Community of Farmers and Eaters",
       "date": "2027-01-30",
-      "time": "17:00",
+      "time": "18:00",
       "venue": "The Park Theatre",
       "category": "date",
       "url": "https://www.ticketweb.ca/event/agrarian-after-dark-growing-a-the-park-theatre-tickets/15073843",
@@ -878,6 +878,17 @@
       "venue": "Destination Dinner Stage",
       "category": "date",
       "url": "https://www.ticketmaster.ca/taylor-made-dreams-winnipeg-manitoba-02-04-2027/event/1100655DADF795AC",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1A47IaS",
+      "title": "Dunk Tank | Fu Fu Chi Chi Choir",
+      "date": "2027-02-04",
+      "time": "19:30",
+      "venue": "Sidestage",
+      "category": "music",
+      "url": "https://www.ticketweb.ca/event/dunk-tank-fu-fu-sidestage-tickets/15128273",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -1259,7 +1270,7 @@
       "id": "tm:rZ7HnEZ1Af8VFf",
       "title": "Shrek Rave",
       "date": "2027-02-19",
-      "time": "21:00",
+      "time": "22:00",
       "venue": "The Park Theatre",
       "category": "music",
       "url": "https://www.ticketweb.ca/event/shrek-rave-the-park-theatre-tickets/14434214",
@@ -1292,7 +1303,7 @@
       "id": "tm:rZ7HnEZ1A4vK8d",
       "title": "Dreams & Rumours - the ultimate tribute to the legendary Fleetwood Mac",
       "date": "2027-02-20",
-      "time": "19:00",
+      "time": "20:00",
       "venue": "The Park Theatre",
       "category": "music",
       "url": "https://www.ticketweb.ca/event/dreams-rumours-the-park-theatre-tickets/15053403",
@@ -1336,7 +1347,7 @@
       "id": "tm:rZ7HnEZ1AfGfPf",
       "title": "Eluveitie | NiNi | Illumishade",
       "date": "2027-02-21",
-      "time": "19:00",
+      "time": "20:00",
       "venue": "The Park Theatre",
       "category": "music",
       "url": "https://www.ticketweb.ca/event/eluveitie-nini-illumishade-the-park-theatre-tickets/14314954",
@@ -1358,7 +1369,7 @@
       "id": "tm:rZ7HnEZ1AfCo0f",
       "title": "Sookram's Double Feature: Fury Road & Fast Five",
       "date": "2027-02-23",
-      "time": "17:30",
+      "time": "18:30",
       "venue": "The Park Theatre",
       "category": "date",
       "url": "https://www.ticketweb.ca/event/sookrams-double-feature-fury-road-the-park-theatre-tickets/14391914",
@@ -1391,7 +1402,7 @@
       "id": "tm:rZ7HnEZ1A4vVGS",
       "title": "Frank Spadone - Comedy in the Park",
       "date": "2027-02-25",
-      "time": "18:30",
+      "time": "19:30",
       "venue": "The Park Theatre",
       "category": "date",
       "url": "https://www.ticketweb.ca/event/frank-spadone-comedy-the-park-theatre-tickets/15074333",
@@ -1424,7 +1435,7 @@
       "id": "tm:rZ7HnEZ1Af887V",
       "title": "Pink Floyds \"Animals\" & Other Pieces For Assorted Lunatics",
       "date": "2027-02-26",
-      "time": "19:00",
+      "time": "20:00",
       "venue": "The Park Theatre",
       "category": "music",
       "url": "https://www.ticketweb.ca/event/pink-floyds-animals-other-the-park-theatre-tickets/14410134",
@@ -1443,17 +1454,6 @@
       "price": "Check organizer for pricing"
     },
     {
-      "id": "tm:rZ7HnEZ1AfGN3f",
-      "title": "WHO’S THE ILLEST!? TOP 16 HIP HOP DANCE BATTLE",
-      "date": "2027-02-27",
-      "time": "19:00",
-      "venue": "The Park Theatre",
-      "category": "date",
-      "url": "https://www.ticketweb.ca/event/whos-the-illest-top-16-the-park-theatre-tickets/14323494",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
       "id": "tm:1Av7Z_KGkUmIFMk",
       "title": "Gerry Dee - The New Stuff Tour",
       "date": "2027-02-27",
@@ -1461,6 +1461,17 @@
       "venue": "Burton Cummings Theatre",
       "category": "date",
       "url": "https://www.ticketmaster.ca/gerry-dee-the-new-stuff-tour-winnipeg-manitoba-02-27-2027/event/1100653DAEA08DC6",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1AfGN3f",
+      "title": "WHO’S THE ILLEST!? TOP 16 HIP HOP DANCE BATTLE",
+      "date": "2027-02-27",
+      "time": "20:00",
+      "venue": "The Park Theatre",
+      "category": "date",
+      "url": "https://www.ticketweb.ca/event/whos-the-illest-top-16-the-park-theatre-tickets/14323494",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -1479,7 +1490,7 @@
       "id": "tm:rZ7HnEZ1Af84-f",
       "title": "Cowboy's Mud Racing Documentary",
       "date": "2027-02-28",
-      "time": "18:00",
+      "time": "19:00",
       "venue": "The Park Theatre",
       "category": "date",
       "url": "https://www.ticketweb.ca/event/cowboys-mud-racing-documentary-the-park-theatre-tickets/14415854",
@@ -1600,7 +1611,7 @@
       "id": "tm:rZ7HnEZ1Af8def",
       "title": "Beast in Black North American tour 2027",
       "date": "2027-03-05",
-      "time": "19:00",
+      "time": "20:00",
       "venue": "The Park Theatre",
       "category": "music",
       "url": "https://www.ticketweb.ca/event/beast-in-black-north-american-the-park-theatre-tickets/14403094",
@@ -1707,17 +1718,6 @@
       "price": "Check organizer for pricing"
     },
     {
-      "id": "tm:rZ7HnEZ1Af8_0V",
-      "title": "Booze & Glory",
-      "date": "2027-03-10",
-      "time": "18:30",
-      "venue": "The Park Theatre",
-      "category": "music",
-      "url": "https://www.ticketweb.ca/event/booze-glory-the-park-theatre-tickets/14419934",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
       "id": "tm:1778v0G6GPS1ec-",
       "title": "Puppers Presents Letterkenny Live",
       "date": "2027-03-10",
@@ -1725,6 +1725,17 @@
       "venue": "Canada Life Centre",
       "category": "date",
       "url": "https://www.ticketmaster.ca/puppers-presents-letterkenny-live-winnipeg-manitoba-03-10-2027/event/110064C973282B61",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1Af8_0V",
+      "title": "Booze & Glory",
+      "date": "2027-03-10",
+      "time": "19:30",
+      "venue": "The Park Theatre",
+      "category": "music",
+      "url": "https://www.ticketweb.ca/event/booze-glory-the-park-theatre-tickets/14419934",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -1945,6 +1956,17 @@
       "venue": "Burton Cummings Theatre",
       "category": "music",
       "url": "https://www.ticketmaster.ca/tommy-emmanuel-cgp-w-very-special-winnipeg-manitoba-03-17-2027/event/110065356A041A68",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1A47I8S",
+      "title": "Jordan Hart & Emily Schultz",
+      "date": "2027-03-17",
+      "time": "20:00",
+      "venue": "The Park Theatre",
+      "category": "music",
+      "url": "https://www.ticketweb.ca/event/jordan-hart-emily-schultz-the-park-theatre-tickets/15128433",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -3060,6 +3082,17 @@
       "price": "Check organizer for pricing"
     },
     {
+      "id": "tm:1AoZkp8Gkd7wz1B",
+      "title": "94Fatso Live in Winnipeg at The Burton Cummings Theatre",
+      "date": "2027-05-28",
+      "time": "20:00",
+      "venue": "Burton Cummings Theatre",
+      "category": "music",
+      "url": "https://www.ticketmaster.ca/94fatso-live-in-winnipeg-at-the-winnipeg-manitoba-05-28-2027/event/11006590C4CB82BA",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
       "id": "tm:Z7r9jZ1AAASuS",
       "title": "Winnipeg Blue Bombers vs. BC Lions",
       "date": "2027-05-29",
@@ -3265,39 +3298,6 @@
       "venue": "Canada Life Centre",
       "category": "music",
       "url": "https://www.ticketmaster.ca/greta-van-fleet-into-the-beginning-winnipeg-manitoba-07-10-2027/event/1100653DE7A3F441",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:Z7r9jZ1AAkkxk",
-      "title": "Winnipeg Blue Bombers vs. Montreal Alouettes",
-      "date": "2027-08-06",
-      "time": "19:30",
-      "venue": "Princess Auto Stadium",
-      "category": "date",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkkxk",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:1AoZk4SGkd30Xaz",
-      "title": "The Doobie Brothers - Walk This World Tour",
-      "date": "2027-08-16",
-      "time": "20:00",
-      "venue": "Canada Life Centre",
-      "category": "music",
-      "url": "https://www.ticketmaster.ca/the-doobie-brothers-walk-this-world-winnipeg-manitoba-08-16-2027/event/11006573D293E278",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:Z7r9jZ1AAkkx7",
-      "title": "Winnipeg Blue Bombers vs. Edmonton Elks",
-      "date": "2027-08-19",
-      "time": "19:30",
-      "venue": "Princess Auto Stadium",
-      "category": "date",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkkx7",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     }

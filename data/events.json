@@ -1,39 +1,6 @@
 {
-  "updated_at": "2026-12-18T21:42:11.361274+00:00",
+  "updated_at": "2026-12-19T04:27:01.971227+00:00",
   "events": [
-    {
-      "id": "tm:1Av7Z_pGknDobMV",
-      "title": "Dinner and A Movie At The MET - It's A Wonderful Life",
-      "date": "2026-12-18",
-      "time": "17:00",
-      "venue": "The Metropolitan Entertainment Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/dinner-and-a-movie-at-the-winnipeg-manitoba-12-18-2026/event/1100656ABB458DF4",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:1778v0G6CXpH4Sq",
-      "title": "Grandpa's Home Alone",
-      "date": "2026-12-18",
-      "time": "18:00",
-      "venue": "Destination Dinner Stage",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/grandpas-home-alone-winnipeg-manitoba-12-18-2026/event/110064EF96F15CDD",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:1AoZkf6GkeggQDI",
-      "title": "Holiday Game | Manitoba Moose vs Rockford IceHogs ",
-      "date": "2026-12-18",
-      "time": "19:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/holiday-game-manitoba-moose-vs-rockford-winnipeg-manitoba-12-18-2026/event/11006507B5D5AEE8",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
     {
       "id": "tm:1778v0G6CXpWASt",
       "title": "Grandpa's Home Alone",
@@ -3298,6 +3265,39 @@
       "venue": "Canada Life Centre",
       "category": "music",
       "url": "https://www.ticketmaster.ca/greta-van-fleet-into-the-beginning-winnipeg-manitoba-07-10-2027/event/1100653DE7A3F441",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:Z7r9jZ1AAkkxk",
+      "title": "Winnipeg Blue Bombers vs. Montreal Alouettes",
+      "date": "2027-08-06",
+      "time": "19:30",
+      "venue": "Princess Auto Stadium",
+      "category": "date",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkkxk",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:1AoZk4SGkd30Xaz",
+      "title": "The Doobie Brothers - Walk This World Tour",
+      "date": "2027-08-16",
+      "time": "20:00",
+      "venue": "Canada Life Centre",
+      "category": "music",
+      "url": "https://www.ticketmaster.ca/the-doobie-brothers-walk-this-world-winnipeg-manitoba-08-16-2027/event/11006573D293E278",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:Z7r9jZ1AAkkx7",
+      "title": "Winnipeg Blue Bombers vs. Edmonton Elks",
+      "date": "2027-08-19",
+      "time": "19:30",
+      "venue": "Princess Auto Stadium",
+      "category": "date",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkkx7",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     }

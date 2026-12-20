@@ -1,61 +1,6 @@
 {
-  "updated_at": "2026-12-19T20:59:09.575462+00:00",
+  "updated_at": "2026-12-20T04:09:52.901883+00:00",
   "events": [
-    {
-      "id": "tm:1778v0G6CXpWASt",
-      "title": "Grandpa's Home Alone",
-      "date": "2026-12-19",
-      "time": "18:00",
-      "venue": "Destination Dinner Stage",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/grandpas-home-alone-winnipeg-manitoba-12-19-2026/event/110064EF96F45CE9",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:1AoZkfAGkdag1qA",
-      "title": "Holiday Weekend | Winnipeg Jets vs. Dallas Stars",
-      "date": "2026-12-19",
-      "time": "19:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/holiday-weekend-winnipeg-jets-vs-dallas-winnipeg-manitoba-12-19-2026/event/11006505C9D4A745",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:rZ7HnEZ1AfuwA7",
-      "title": "The Winnipeg Comedy Showcase, Jared Story Your Host Chad Anderson, Spencer Adamus, Kristen Einarson, Milan Horanski, Evan Lowes, Spencer Kelly",
-      "date": "2026-12-19",
-      "time": "19:00",
-      "venue": "The Park Theatre",
-      "category": "date",
-      "url": "https://www.ticketweb.ca/event/the-winnipeg-comedy-showcase-jared-the-park-theatre-tickets/14372144",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:rZ7HnEZ1Af8t4V",
-      "title": "Malefaction | Withdrawal | Every Second Counts | Merin",
-      "date": "2026-12-19",
-      "time": "20:30",
-      "venue": "Sidestage",
-      "category": "music",
-      "url": "https://www.ticketweb.ca/event/malefaction-withdrawal-every-sidestage-tickets/14429574",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:rZ7HnEZ1Af8fC7",
-      "title": "The Emo Nightmare Before Christmas Winnipeg at Park Theatre w/ DJ Liam Cormier - Dec 19 2026",
-      "date": "2026-12-19",
-      "time": "22:00",
-      "venue": "The Park Theatre",
-      "category": "music",
-      "url": "https://www.ticketweb.ca/event/the-emo-nightmare-before-christmas-the-park-theatre-tickets/14414384",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
     {
       "id": "tm:1778v0G6CXbrPHq",
       "title": "Grandpa's Home Alone",
@@ -3298,6 +3243,61 @@
       "venue": "Canada Life Centre",
       "category": "music",
       "url": "https://www.ticketmaster.ca/the-doobie-brothers-walk-this-world-winnipeg-manitoba-08-16-2027/event/11006573D293E278",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:Z7r9jZ1AAkkx7",
+      "title": "Winnipeg Blue Bombers vs. Edmonton Elks",
+      "date": "2027-08-19",
+      "time": "19:30",
+      "venue": "Princess Auto Stadium",
+      "category": "date",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkkx7",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1A4Zs_K",
+      "title": "Dadstock 2027",
+      "date": "2027-08-21",
+      "time": "19:30",
+      "venue": "The Park Theatre",
+      "category": "music",
+      "url": "https://www.ticketweb.ca/event/dadstock-2027-the-park-theatre-tickets/15031653",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:16oZk40OwZAGd1aA",
+      "title": "King Gizzard and the Lizard Wizard",
+      "date": "2027-08-26",
+      "time": "20:00",
+      "venue": "Burton Cummings Theatre",
+      "category": "music",
+      "url": "https://www.ticketmaster.ca/king-gizzard-and-the-lizard-wizard-winnipeg-manitoba-08-26-2027/event/11006564832B2984",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:Z7r9jZ1AAA83e",
+      "title": "The Party Animals vs. Texas Tailgaters",
+      "date": "2027-08-28",
+      "time": "19:30",
+      "venue": "Princess Auto Stadium",
+      "category": "date",
+      "url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAA83e",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:Z7r9jZ1AAASus",
+      "title": "Winnipeg Blue Bombers vs. Saskatchewan Roughriders",
+      "date": "2027-09-11",
+      "time": "15:00",
+      "venue": "Princess Auto Stadium",
+      "category": "date",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAASus",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     }

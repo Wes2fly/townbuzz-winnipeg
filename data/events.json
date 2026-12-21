@@ -1,50 +1,6 @@
 {
-  "updated_at": "2026-12-20T21:15:14.998254+00:00",
+  "updated_at": "2026-12-21T04:40:59.252232+00:00",
   "events": [
-    {
-      "id": "tm:1778v0G6CXbrPHq",
-      "title": "Grandpa's Home Alone",
-      "date": "2026-12-20",
-      "time": "17:00",
-      "venue": "Destination Dinner Stage",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/grandpas-home-alone-winnipeg-manitoba-12-20-2026/event/110064EF987A5F1D",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:1AoZkfAGkd1iQ-I",
-      "title": "Holiday Weekend | Winnipeg Jets vs. Dallas Stars",
-      "date": "2026-12-20",
-      "time": "17:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/holiday-weekend-winnipeg-jets-vs-dallas-winnipeg-manitoba-12-20-2026/event/11006505CAB1A868",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:1Av7Z_8GktWqdmW",
-      "title": "Hotel California - The Original Eagles Tribute",
-      "date": "2026-12-20",
-      "time": "19:00",
-      "venue": "Club Regent Event Centre",
-      "category": "music",
-      "url": "https://www.ticketmaster.ca/hotel-california-the-original-eagles-tribute-winnipeg-manitoba-12-20-2026/event/1100650A7D743BBD",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:rZ7HnEZ1AfC4vV",
-      "title": "Northshore & Rivers — Album Release Concert",
-      "date": "2026-12-20",
-      "time": "20:00",
-      "venue": "The Park Theatre",
-      "category": "music",
-      "url": "https://www.ticketweb.ca/event/northshore-rivers-album-the-park-theatre-tickets/14395074",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
     {
       "id": "tm:1aoZkpdxA0zZeC8",
       "title": "Dinner and A Movie At The MET - Home Alone 2",
@@ -3298,6 +3254,50 @@
       "venue": "Princess Auto Stadium",
       "category": "date",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAASus",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:Z7r9jZ1AAkkOK",
+      "title": "Winnipeg Blue Bombers vs. Calgary Stampeders",
+      "date": "2027-09-24",
+      "time": "19:00",
+      "venue": "Princess Auto Stadium",
+      "category": "date",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkkOK",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:Z7r9jZ1AAkkOo",
+      "title": "Winnipeg Blue Bombers vs. Ottawa REDBLACKS",
+      "date": "2027-10-02",
+      "time": "18:00",
+      "venue": "Princess Auto Stadium",
+      "category": "date",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkkOo",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:1av7Z_bCZjxZd27G",
+      "title": "Jesse Cook Forever Live",
+      "date": "2027-10-02",
+      "time": "19:30",
+      "venue": "Burton Cummings Theatre",
+      "category": "music",
+      "url": "https://www.ticketmaster.ca/jesse-cook-forever-live-winnipeg-manitoba-10-02-2027/event/1100658380722E3B",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:1Av7Z_9Gky-Roqo",
+      "title": "Matchbox Twenty - 30",
+      "date": "2027-10-03",
+      "time": "19:30",
+      "venue": "Canada Life Centre",
+      "category": "music",
+      "url": "https://www.ticketmaster.ca/matchbox-twenty-30-winnipeg-manitoba-10-03-2027/event/1100657E61BD1751",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     }

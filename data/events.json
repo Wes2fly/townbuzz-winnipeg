@@ -1,28 +1,6 @@
 {
-  "updated_at": "2026-12-27T21:57:50.461462+00:00",
+  "updated_at": "2026-12-28T05:21:20.213555+00:00",
   "events": [
-    {
-      "id": "tm:1778v0G6CXbLAHP",
-      "title": "Grandpa's Home Alone",
-      "date": "2026-12-27",
-      "time": "17:00",
-      "venue": "Destination Dinner Stage",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/grandpas-home-alone-winnipeg-manitoba-12-27-2026/event/110064EF987C5F25",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:rZ7HnEZ1A4eKfS",
-      "title": "Men in Cheap Suits with Special Guest Lisa Bell",
-      "date": "2026-12-27",
-      "time": "20:00",
-      "venue": "The Park Theatre",
-      "category": "music",
-      "url": "https://www.ticketweb.ca/event/men-in-cheap-suits-with-the-park-theatre-tickets/15093533",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
     {
       "id": "tm:1AoZkfAGkdALBFq",
       "title": "Winnipeg Jets vs. San Jose Sharks",

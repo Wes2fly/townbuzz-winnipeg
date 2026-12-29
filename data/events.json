@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-28T15:52:31.912195+00:00",
+  "updated_at": "2026-12-29T01:35:34.633646+00:00",
   "events": [
-    {
-      "id": "tm:1AoZkfAGkdALBFq",
-      "title": "Winnipeg Jets vs. San Jose Sharks",
-      "date": "2026-12-28",
-      "time": "19:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/winnipeg-jets-vs-san-jose-sharks-winnipeg-manitoba-12-28-2026/event/11006505C57FA21D",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
     {
       "id": "tm:1AoZkf6Gkeg5nMw",
       "title": "Manitoba Moose vs. Abbotsford Canucks",

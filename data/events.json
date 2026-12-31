@@ -1,28 +1,6 @@
 {
-  "updated_at": "2026-12-30T23:41:50.636834+00:00",
+  "updated_at": "2026-12-31T05:33:19.493285+00:00",
   "events": [
-    {
-      "id": "tm:rZ7HnEZ1A47AFN",
-      "title": "PRIVATE EVENT",
-      "date": "2026-12-30",
-      "time": "19:00",
-      "venue": "The Park Theatre",
-      "category": "date",
-      "url": "https://www.ticketweb.ca/event/private-event-the-park-theatre-tickets/15105223",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:16oZkfY_bZAGdAG6",
-      "title": "Trooper",
-      "date": "2026-12-30",
-      "time": "20:00",
-      "venue": "Burton Cummings Theatre",
-      "category": "music",
-      "url": "https://www.ticketmaster.ca/trooper-winnipeg-manitoba-12-30-2026/event/11006530658B24B6",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
     {
       "id": "tm:1AoZkf6GkeSZnn6",
       "title": "New Year's Eve | Manitoba Moose vs. Abbotsford Canucks ",

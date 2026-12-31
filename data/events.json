@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-31T14:03:26.060732+00:00",
+  "updated_at": "2026-12-31T23:15:46.152302+00:00",
   "events": [
-    {
-      "id": "tm:1AoZkf6GkeSZnn6",
-      "title": "New Year's Eve | Manitoba Moose vs. Abbotsford Canucks ",
-      "date": "2026-12-31",
-      "time": "16:00",
-      "venue": "Canada Life Centre",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/new-years-eve-manitoba-moose-vs-winnipeg-manitoba-12-31-2026/event/11006507B302AA87",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
     {
       "id": "tm:1778v0G6CX_fUZN",
       "title": "Grandpa's Home Alone",
@@ -218,6 +207,17 @@
       "venue": "Canada Life Centre",
       "category": "date",
       "url": "https://www.ticketmaster.ca/slurpee-holders-giveaway-winnipeg-jets-vs-winnipeg-manitoba-01-07-2027/event/11006505D123B09F",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1A4Ap3K",
+      "title": "ATM (After the Moon) - Hip Hop Showcase",
+      "date": "2027-01-07",
+      "time": "20:00",
+      "venue": "Sidestage",
+      "category": "music",
+      "url": "https://www.ticketweb.ca/event/atm-after-the-moon-sidestage-tickets/15156493",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },
@@ -2550,6 +2550,17 @@
       "venue": "Burton Cummings Theatre",
       "category": "date",
       "url": "https://www.ticketmaster.ca/winnipeg-comedy-festival-winnipeg-manitoba-04-30-2027/event/1100655DC357B0CB",
+      "source": "Ticketmaster",
+      "price": "Check organizer for pricing"
+    },
+    {
+      "id": "tm:rZ7HnEZ1A47P7S",
+      "title": "BREAKING THE CURSE - Canadian Wrestling Elite",
+      "date": "2027-04-30",
+      "time": "19:15",
+      "venue": "The Park Theatre",
+      "category": "date",
+      "url": "https://www.ticketweb.ca/event/breaking-the-curse-the-park-theatre-tickets/15125133",
       "source": "Ticketmaster",
       "price": "Check organizer for pricing"
     },

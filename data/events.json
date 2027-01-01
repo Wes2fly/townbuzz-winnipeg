@@ -1,39 +1,6 @@
 {
-  "updated_at": "2026-12-31T23:15:46.152302+00:00",
+  "updated_at": "2027-01-01T05:53:55.672648+00:00",
   "events": [
-    {
-      "id": "tm:1778v0G6CX_fUZN",
-      "title": "Grandpa's Home Alone",
-      "date": "2026-12-31",
-      "time": "19:00",
-      "venue": "Destination Dinner Stage",
-      "category": "date",
-      "url": "https://www.ticketmaster.ca/grandpas-home-alone-winnipeg-manitoba-12-31-2026/event/110064EF99536023",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:1k78vP1bGAC97ld",
-      "title": "Streetheart",
-      "date": "2026-12-31",
-      "time": "20:00",
-      "venue": "Club Regent Event Centre",
-      "category": "music",
-      "url": "https://www.ticketmaster.ca/streetheart-winnipeg-manitoba-12-31-2026/event/110065298E5C4AC3",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
-    {
-      "id": "tm:rZ7HnEZ1Afo6F0",
-      "title": "NYE at Sidestage w/ Vapour Trails",
-      "date": "2026-12-31",
-      "time": "20:00",
-      "venue": "Sidestage",
-      "category": "music",
-      "url": "https://www.ticketweb.ca/event/nye-at-sidestage-w-vapour-sidestage-tickets/14447224",
-      "source": "Ticketmaster",
-      "price": "Check organizer for pricing"
-    },
     {
       "id": "tm:rZ7HnEZ1A47A-S",
       "title": "Wackydoodle Dance Party for Kids | New Year’s Day Special",
